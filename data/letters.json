@@ -1,1 +1,12 @@
-{}
+{
+ "L1760544000000": {
+  "date": "2026-10-15",
+  "kind": "Canvas pages",
+  "tool": "ChatGPT",
+  "title": "Fixing my Canvas welcome page",
+  "ai": "ChatGPT reviewed screenshots of my \"Welcome to Journalism\" page and its HTML. It found that a float: left on my photo was pushing it into the next section, then rewrote the page in the black-and-gold style I use throughout my course. When the Module 0 section still had too much empty space, it explained that my cat GIF was taller than the text, then shrank the GIF, moved the text up and tightened the padding.",
+  "me": "I described what looked wrong, pasted the code into Canvas, checked the published page and asked for changes when something still looked awkward. I kept my own words, photos and GIFs. I wasn't asking AI to redesign my course. AI-generated HTML doesn't automatically mean the page will look good in Canvas, so I had to test it there and decide what still needed work.",
+  "take": "Yes. It helped me build something I know I want but don't know how to build myself, in about 20 minutes instead of an hour or two. Being able to show it screenshots and just say \"I don't like all that empty space\" was the most useful part.",
+  "link": "https://chatgpt.com/share/6b1da1b0-ec28-83e9-be06-db7ddf043c3c"
+ }
+}
