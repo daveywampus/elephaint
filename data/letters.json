@@ -1,12 +1,11 @@
 {
  "L1760544000000": {
-  "date": "2026-10-15",
+  "date": "2026-12-08",
   "kind": "Canvas pages",
   "tool": "ChatGPT",
-  "title": "Fixing my Canvas welcome page",
-  "ai": "ChatGPT reviewed screenshots of my \"Welcome to Journalism\" page and its HTML. It found that a float: left on my photo was pushing it into the next section, then rewrote the page in the black-and-gold style I use throughout my course. When the Module 0 section still had too much empty space, it explained that my cat GIF was taller than the text, then shrank the GIF, moved the text up and tightened the padding.",
-  "me": "I described what looked wrong, pasted the code into Canvas, checked the published page and asked for changes when something still looked awkward. I kept my own words, photos and GIFs. I wasn't asking AI to redesign my course. AI-generated HTML doesn't automatically mean the page will look good in Canvas, so I had to test it there and decide what still needed work.",
-  "take": "Yes. It helped me build something I know I want but don't know how to build myself, in about 20 minutes instead of an hour or two. Being able to show it screenshots and just say \"I don't like all that empty space\" was the most useful part.",
+  "title": "The Final Countdown: rebuilding my final in Canvas",
+  "ai": "With seven school days left in the quarter and a First Amendment unit I hadn't covered, ChatGPT suggested cutting the final portfolio from 10 points to 6, making the second article optional and turning the First Amendment into a portfolio option instead of a full unit. Then it redesigned my Canvas pages as a retro game collection: the final as a synthwave \"Final Countdown,\" the article types as game cartridges, and each portfolio option with its own look (film camera, cassette tape, a '90s computer desktop, detective case files, a pixel design studio and a comic book). It kept my original links and requirements.",
+  "me": "I decided my students should spend the rest of the quarter on their final instead of rushing through another unit. I pasted in my original Canvas code one page at a time and set the vibe: retro, synthwave, the Final Countdown. When it got too purple and magenta, I asked for different colors. I also had it merge two redundant article-type pages into one.",
   "link": "https://chatgpt.com/share/6b1da1b0-ec28-83e9-be06-db7ddf043c3c"
  }
 }
