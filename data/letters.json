@@ -4,8 +4,139 @@
   "kind": "Canvas pages",
   "tool": "ChatGPT",
   "title": "The Final Countdown: rebuilding my final in Canvas",
+  "backstory": "I love Canvas. I feel fortunate, because the first school I worked at was very forward-thinking with technology. When I got there, I was given a laptop. At the time I thought it was low quality, but I should have been more thankful. (In my defense, it came with Cheeto crumbs.) We started on Angel, a Canvas-like platform, and the next year we switched to Canvas with help from ESU 2. It kept me from printing a bunch, and it kept my curriculum, resources and assignments organized.\n\nStill, I always felt like something was missing, and I'm still looking for it. Modules make it easy to organize, but schools often wanted lesson plans by week, and students and parents appreciated a home page that was current with that day's lesson. Keeping it all up to date felt like another part-time job, with a lot of trial and error and never enough time to keep it accurate.\n\nThen COVID happened. While other schools scrambled, I didn't feel much different about what I was offering. I was actually frustrated that we had to slow down when, in theory, we could have kept going, though I understand that community, family finances and other troubles were hit hard. By the time I got to FHS, I felt like I knew Canvas better than most.\n\nI also tend to veer off the intended path. I don't sync Canvas to PowerSchool, because I like having more control, and entering grades twice makes me catch my own mistakes. I also skip the district's home page template. It's a long Monday-through-Friday schedule that needs constant updating, and it basically looks like a Google Doc. I know looks aren't a major thing in education, but I think design can make educational interfaces more engaging and interactive.\n\nSo on Dec. 8, I redesigned my Intro to Journalism final in Canvas so students would focus only on the final. (I had already used ChatGPT to overhaul it in the first quarter.) For finals, I always think of the Final Countdown song and retro vibes, so I went down that path.",
   "ai": "With seven school days left in the quarter and a First Amendment unit I hadn't covered, ChatGPT suggested cutting the final portfolio from 10 points to 6, making the second article optional and turning the First Amendment into a portfolio option instead of a full unit. Then it redesigned my Canvas pages as a retro game collection: the final as a synthwave \"Final Countdown,\" the article types as game cartridges, and each portfolio option with its own look (film camera, cassette tape, a '90s computer desktop, detective case files, a pixel design studio and a comic book). It kept my original links and requirements.",
   "me": "I decided my students should spend the rest of the quarter on their final instead of rushing through another unit. I pasted in my original Canvas code one page at a time and set the vibe: retro, synthwave, the Final Countdown. When it got too purple and magenta, I asked for different colors. I also had it merge two redundant article-type pages into one.",
+  "take": "Mostly, yes. The pages look more interesting and engaging, and I think they present the information better. But they need to be condensed and simplified a lot. I'll either update them Monday or tackle them next quarter, because I don't want to confuse students in the middle of their final.\n\nI'd also like to get feedback from my students. Do they really care? Are the designs helpful?",
+  "gallery": [
+   {
+    "t": "The final itself, three versions",
+    "items": [
+     {
+      "src": "img/letters/fc/final-2025.jpg",
+      "thumb": "img/letters/fc/final-2025-t.jpg",
+      "cap": "2025–26: plain Canvas page"
+     },
+     {
+      "src": "img/letters/fc/final-fall.jpg",
+      "thumb": "img/letters/fc/final-fall-t.jpg",
+      "cap": "Fall 2026: black-and-gold (ChatGPT, Q1)"
+     },
+     {
+      "src": "img/letters/fc/final-countdown.jpg",
+      "thumb": "img/letters/fc/final-countdown-t.jpg",
+      "cap": "Dec. 2026: The Final Countdown"
+     }
+    ]
+   },
+   {
+    "t": "Article types",
+    "items": [
+     {
+      "src": "img/letters/fc/b-articles.jpg",
+      "thumb": "img/letters/fc/b-articles-t.jpg",
+      "cap": "Before: Additional/New Article Types"
+     },
+     {
+      "src": "img/letters/fc/a-articles.jpg",
+      "thumb": "img/letters/fc/a-articles-t.jpg",
+      "cap": "After: Select Your Cartridge"
+     }
+    ]
+   },
+   {
+    "t": "Photo essay",
+    "items": [
+     {
+      "src": "img/letters/fc/b-photo.jpg",
+      "thumb": "img/letters/fc/b-photo-t.jpg",
+      "cap": "Before"
+     },
+     {
+      "src": "img/letters/fc/a-photo.jpg",
+      "thumb": "img/letters/fc/a-photo-t.jpg",
+      "cap": "After: Beyond the Frame"
+     }
+    ]
+   },
+   {
+    "t": "Podcast",
+    "items": [
+     {
+      "src": "img/letters/fc/b-podcast.jpg",
+      "thumb": "img/letters/fc/b-podcast-t.jpg",
+      "cap": "Before"
+     },
+     {
+      "src": "img/letters/fc/a-podcast.jpg",
+      "thumb": "img/letters/fc/a-podcast-t.jpg",
+      "cap": "After: You're On Air"
+     }
+    ]
+   },
+   {
+    "t": "Modern curriculum reflection",
+    "items": [
+     {
+      "src": "img/letters/fc/b-curriculum.jpg",
+      "thumb": "img/letters/fc/b-curriculum-t.jpg",
+      "cap": "Before"
+     },
+     {
+      "src": "img/letters/fc/a-curriculum.jpg",
+      "thumb": "img/letters/fc/a-curriculum-t.jpg",
+      "cap": "After: Learning OS"
+     }
+    ]
+   },
+   {
+    "t": "Think Like a Journalist",
+    "items": [
+     {
+      "src": "img/letters/fc/b-scenarios.jpg",
+      "thumb": "img/letters/fc/b-scenarios-t.jpg",
+      "cap": "Before"
+     },
+     {
+      "src": "img/letters/fc/a-scenarios.jpg",
+      "thumb": "img/letters/fc/a-scenarios-t.jpg",
+      "cap": "After: The Case Files"
+     }
+    ]
+   },
+   {
+    "t": "Social media graphics",
+    "items": [
+     {
+      "src": "img/letters/fc/b-social.jpg",
+      "thumb": "img/letters/fc/b-social-t.jpg",
+      "cap": "Before (Fall 2026)"
+     },
+     {
+      "src": "img/letters/fc/a-social.jpg",
+      "thumb": "img/letters/fc/a-social-t.jpg",
+      "cap": "After: Pixel Studio"
+     }
+    ]
+   },
+   {
+    "t": "Editorial cartooning",
+    "items": [
+     {
+      "src": "img/letters/fc/b-cartoon.jpg",
+      "thumb": "img/letters/fc/b-cartoon-t.jpg",
+      "cap": "Before"
+     },
+     {
+      "src": "img/letters/fc/a-cartoon.jpg",
+      "thumb": "img/letters/fc/a-cartoon-t.jpg",
+      "cap": "After: Draw Your Point!"
+     }
+    ]
+   }
+  ],
+  "galleryNote": "Click any page to see it full size. Student work shown on these pages is blurred.",
+  "pdf": "img/letters/final-countdown-chat.pdf",
   "link": "https://chatgpt.com/share/6b1da1b0-ec28-83e9-be06-db7ddf043c3c"
  }
 }
