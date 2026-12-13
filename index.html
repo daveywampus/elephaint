@@ -127,6 +127,22 @@ h1+.byl,h2+.byl{display:flex;width:max-content}
 @keyframes hbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @media (prefers-reduced-motion:reduce){.hkey img.hom{animation:none}}
 .flab{color:var(--b);margin-left:6px}
+
+.tlib{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:28px;align-items:start;margin-top:10px}
+.tplayer{min-width:0}.tape .vhs{margin:0 0 4px}.tph{font-size:clamp(26px,3vw,34px);margin:10px 0 6px}
+.track{position:sticky;top:16px;display:flex;flex-direction:column;gap:8px;padding:14px 12px 16px;background:linear-gradient(#5a3a22,#3e2612);border-radius:8px;box-shadow:inset 0 0 0 4px #2a180b,0 6px 0 #1a0e06}
+.track-h{margin:0 0 4px;color:#f1c40f;font-size:12px;text-align:center}
+.spine{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px;height:62px;padding:0 10px 0 0;background:#141414;border-radius:3px;box-shadow:0 3px 0 #000,inset 0 0 0 2px #2a2a2a;transition:transform .15s,box-shadow .15s;color:#222}
+.spine .sp-n{writing-mode:vertical-rl;transform:rotate(180deg);background:var(--sc);color:#141414;font:700 10px/1 'Courier New',monospace;letter-spacing:.08em;height:100%;display:flex;align-items:center;justify-content:center;padding:0 5px;border-radius:3px 0 0 3px}
+.spine .sp-l{background:#f6f0dc;border-radius:2px;padding:6px 8px;display:flex;flex-direction:column;gap:2px;min-width:0;box-shadow:inset 0 -3px 0 var(--sc)}
+.spine .sp-l b{font:700 14px/1.15 'Courier New',monospace;color:#222}.spine .sp-l small{font-size:11px;color:#6b5a48;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spine .sp-play{color:#555;font-size:14px}
+.spine:hover,.spine:focus-visible{transform:translateX(-6px)}
+.spine.on{transform:translateX(-14px);box-shadow:0 3px 0 #000,inset 0 0 0 2px var(--sc),0 0 16px rgba(241,196,15,.35)}.spine.on .sp-play{color:var(--sc);animation:blinkp 1.2s steps(2) infinite}
+@keyframes blinkp{50%{opacity:.2}}
+.spine.blank{cursor:default;opacity:.55}.spine.blank .sp-n{background:#777}
+@media (max-width:900px){.tlib{grid-template-columns:1fr}.track{position:static;order:-1;flex-direction:row;overflow-x:auto;padding:12px}.spine{flex:0 0 200px}.spine.on{transform:translateY(-6px)}.spine:hover{transform:translateY(-4px)}.track-h{display:none}}
+@media (prefers-reduced-motion:reduce){.spine.on .sp-play{animation:none}}
 </style>
 </head>
 <body>
@@ -481,11 +497,16 @@ details.note div{font-size:16px}
 <img class="prop" src="img/prop-flydragon.png" alt="" aria-hidden="true" style="right:6%;top:24px;width:min(30vw,300px);z-index:-1;opacity:.45;filter:none">
 <div class="wrap">
   <section class="phead">
-    <img class="me emote" src="img/d2-camera.png" alt="Pixel David taking a photo"><div class="vhs"><i data-spr="vhs"></i><span class="px" style="color:var(--b)">Behind the scenes · Tape 1</span></div>
-    <h1>How this site got built</h1><span class="byl" data-by="both"></span>
-    <p class="lede">Rewind to the start. Open any entry to see what happened and who did what.</p>
+    <img class="me emote" src="img/d2-camera.png" alt="Pixel David taking a photo"><div class="vhs"><i data-spr="vhs"></i><span class="px" style="color:var(--b)">Behind the scenes</span></div>
+    <h1>The tape library</h1>
+    <p class="lede">Every part of how this site got made is on a tape. Pick one off the shelf to play it.</p>
   </section>
-  <ol class="tl">
+  <div class="tlib">
+    <div class="tplayer" id="tplayer">
+      <section class="tape" id="tape-t1"><div class="vhs"><i data-spr="vhs"></i><span class="px" style="color:var(--b)">Tape 1</span></div>
+      <h2 class="tph">How this site got built</h2><span class="byl" data-by="both"></span>
+      <p class="lede" style="margin:0 0 18px">Rewind to the start. Open any entry to see what happened and who did what.</p>
+      <ol class="tl">
     <li><details><summary><span class="px">Dec 3</span><b>Gathering the footage</b></summary><div><p>I shared my TEAC 960 syllabus and my Strands A–D document with Claude so the site would start from my real work, not filler.</p></div></details></li>
     <li><details><summary><span class="px">Dec 3</span><b>Cutting the dream sequence</b></summary><div><p>The first draft had a dreamy, floaty look. It read as generic AI art, so I rejected it and went with a late-90s video store and kid’s bedroom instead.</p></div></details></li>
     <li><details><summary><span class="px">Dec 3</span><b>Channel surfing</b></summary><div><p>Version one was a CRT you flip between channels, modeled on the woodgrain RCA set I grew up with. Strands were VHS tapes, projects were game cartridges, writing was a comic page and About was a D&amp;D character sheet.</p></div></details></li>
@@ -502,8 +523,8 @@ details.note div{font-size:16px}
     <li><details><summary><span class="px">Dec 13</span><b>Wearing my scarlet AI</b></summary><div><p>I started a diary of how I really use AI as a teacher. The first letter is about rebuilding my final in Canvas as the Final Countdown, with my backstory and a before-and-after gallery from my own screenshots. The book opens dark, with glowing red letters, like Stranger Things.</p></div></details></li>
     <li class="next"><details><summary><span class="px">Next</span><b>Coming attractions</b></summary><div><ul><li>Google plans to turn Gems into skills in June 2027, so the Gem links will change</li><li>Post the full 10(D) 8(Re) paper once I have permission</li><li>Finish Strand D</li><li>Write more Scarlet Letters</li><li>Condense the Final Countdown pages and ask my students what they think of them</li><li>Add the first cards to the Research Binder</li><li>Link Student Insight to a real AI page on Tiger’s Eye</li></ul></div></details></li>
   </ol>
-
-  <div class="vhs" style="margin-top:clamp(30px,4vw,50px)"><i data-spr="vhs"></i><span class="px" style="color:var(--b)">Behind the scenes · Tape 2</span></div>
+</section>
+      <section class="tape" id="tape-t2" hidden><div class="vhs"><i data-spr="vhs"></i><span class="px" style="color:var(--b)">Tape 2</span></div>
   <h2 style="font-size:clamp(26px,3vw,34px);margin:14px 0 8px">The sprite saga</h2><span class="byl" data-by="both"></span>
   <p class="lede" style="margin:0 0 20px">How Pixel David, Watts and Miyu got their looks, one round of feedback at a time. The quotes are what I typed to Claude that night.</p>
   <ol class="saga">
@@ -536,7 +557,8 @@ details.note div{font-size:16px}
   </ol>
   <div class="refs"><p class="px" style="color:var(--mut);margin:0">Other examples I pointed Claude to</p><p style="margin:6px 0 0">These aren’t shown here because they’re other artists’ work:</p><ul><li>Stardew Valley character sprites and portraits</li><li>Pokémon overworld trainer sprites</li><li>A sheet of pixel cats that I marked up in red to show which styles I liked and didn’t</li><li>A pixel-art figurine and a few stock pixel characters</li></ul></div>
 
-  <div class="vhs" style="margin-top:clamp(30px,4vw,50px)"><i data-spr="vhs"></i><span class="px" style="color:var(--b)">Behind the scenes · Tape 3</span></div>
+  </section>
+      <section class="tape" id="tape-t3" hidden><div class="vhs"><i data-spr="vhs"></i><span class="px" style="color:var(--b)">Tape 3</span></div>
   <h2 style="font-size:clamp(26px,3vw,34px);margin:14px 0 8px">Side quests: remaking the art by hand</h2><span class="byl" data-by="both"></span>
   <p class="lede" style="margin:0 0 8px">I didn’t draw the art on this site. AI did, with me choosing and directing. Since I combined this project with my comps work for Dr. Reeves, I’m going to remake every piece myself and add my own twists as I enter my comps exam era.</p>
   <p style="max-width:70ch;margin:0 0 4px">This list brings me back to the site so I:</p>
@@ -548,11 +570,20 @@ details.note div{font-size:16px}
   <div class="qbar"><span class="px" id="qcount" style="color:var(--b)">0 of 0 remade</span><span class="bar2"><i id="qbar" style="width:0%"></i></span></div>
   <div class="quests" id="quests"></div>
   <div style="display:flex;align-items:end;gap:16px;margin:20px 0 0 4px"><img class="me" src="img/wx-box.png" alt="Watts peeking out of a cardboard box" style="width:clamp(80px,10vw,120px)"><img class="me" src="img/d2-coffee.png" alt="Pixel David drinking coffee" style="width:clamp(100px,12vw,140px)"><img class="me" src="img/mx-tea.png" alt="Miyu sipping tea" style="width:clamp(70px,8vw,100px)"></div>
-  <h2 style="font-size:clamp(26px,3vw,34px);margin-top:20px">How Claude and I worked together</h2><span class="byl" data-by="both"></span>
+  </section>
+      <section class="tape" id="tape-t4" hidden><div class="vhs"><i data-spr="vhs"></i><span class="px" style="color:var(--b)">Tape 4</span></div>
+      <h2 class="tph">How Claude and I worked together</h2><span class="byl" data-by="both"></span>
   <div class="who">
     <div style="--k:var(--b)"><p class="px" style="color:var(--b);margin:0">My part</p><ul><li>The concept and the retro direction</li><li>Every source: syllabus, strands, tool descriptions</li><li>Picking the look of the sprites and directing every round of changes</li><li>My Canvas pages, screenshots and diary stories</li><li>Rejecting what didn’t feel like me, and catching mistakes, like who really made the sprites</li><li>The final say on every word</li></ul></div>
     <div style="--k:var(--glow)"><p class="px" style="color:var(--glow);margin:0">Claude’s part</p><ul><li>All of the HTML, CSS and JavaScript</li><li>First drafts of page text from my documents</li><li>Cleaning up the sprite files and animating them, like the walk across the carpet</li><li>Drawing the props, icons, games and room décor</li><li>Turning my stories into drafts I edit, and publishing each update to GitHub</li></ul></div>
     <div style="--k:var(--c)"><p class="px" style="color:#8fb4f5;margin:0">Why it’s here</p><p>My research is about honest AI disclosure. A site about that should disclose how it was made.</p></div>
+  </div>
+</section>
+    </div>
+    <aside class="track" aria-label="Tape library">
+      <p class="px track-h">The tape shelf</p>
+      <button type="button" class="spine on" data-t="t1" style="--sc:#f1c40f" aria-pressed="true"><span class="sp-n">TAPE 1</span><span class="sp-l"><b>How this site got built</b><small>Dec 3–13 · the timeline</small></span><span class="sp-play" aria-hidden="true">▶</span></button><button type="button" class="spine" data-t="t2" style="--sc:#ff7eb6" aria-pressed="false"><span class="sp-n">TAPE 2</span><span class="sp-l"><b>The sprite saga</b><small>Dec 9 · seven rounds</small></span><span class="sp-play" aria-hidden="true">▶</span></button><button type="button" class="spine" data-t="t3" style="--sc:#7be08c" aria-pressed="false"><span class="sp-n">TAPE 3</span><span class="sp-l"><b>Side quests</b><small>Remaking the art by hand</small></span><span class="sp-play" aria-hidden="true">▶</span></button><button type="button" class="spine" data-t="t4" style="--sc:#7fb4ff" aria-pressed="false"><span class="sp-n">TAPE 4</span><span class="sp-l"><b>How we worked together</b><small>Me, Claude and the receipts</small></span><span class="sp-play" aria-hidden="true">▶</span></button><div class="spine blank" aria-hidden="true"><span class="sp-n">TAPE 5</span><span class="sp-l"><b>(blank)</b><small>record later</small></span></div>
+    </aside>
   </div>
 </div>
 </main>
@@ -1517,6 +1548,13 @@ fetch('data/cards.json').then(r=>r.json()).then(j=>{if(!cLive){cA=j;cRender()}})
 (async()=>{try{if(typeof claude==='undefined'||!claude.use)return;const db=await claude.use('db');if(!db)return;cDb=db;
   const u=await claude.use('user');cOwner=(await u?.isOwner?.())??false;cRender();
   db.collection('cards').onSnapshot(snap=>{const o={};snap.docs.forEach(d=>{o[d.id]=d.data()});cA=o;cLive=true;cRender()},()=>{});}catch(e){}})();
+
+// ---------- Tape library ----------
+document.querySelectorAll('.spine[data-t]').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.spine[data-t]').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});
+  document.querySelectorAll('#tplayer .tape').forEach(t=>t.hidden=t.id!=='tape-'+b.dataset.t);
+  const tp=$('#tplayer');if(tp.getBoundingClientRect().top<0||matchMedia('(max-width:900px)').matches)tp.scrollIntoView({behavior:'smooth',block:'start'});
+}));
 // ---------- Player 1 sprites ----------
 const IMG=n=>'img/'+n+'.png';
 ['d2-right-walk-1','d2-right-walk-2','d2-left-walk-1','d2-left-walk-2','d2-right-idle','d2-left-idle','d2-laughing','d2-love','d2-surprised','d2-happy','d2-worried','d2-coffee','d2-camera','wx-walking','wx-side-idle','mx-walking','mx-side-idle','wx-sunglasses','wx-fish','wx-bucket','wx-box','wx-surprised','wx-belly-up','wx-yarn','wx-tangled','wx-stretching','mx-queen','mx-monocle','mx-tea','mx-sparkling','mx-butterfly','mx-grooming','mx-royal-cushion','mx-pedestal','mx-sleeping'].forEach(n=>{const i=new Image();i.src=IMG(n)});
