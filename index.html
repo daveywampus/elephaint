@@ -76,6 +76,44 @@ img.peek{position:absolute}
 .peek{position:absolute;right:clamp(16px,6%,60px);bottom:-4px;width:clamp(84px,10vw,112px);z-index:3;pointer-events:none}
 .sitby{position:absolute;width:clamp(70px,9vw,100px);pointer-events:none;z-index:3}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.bslot{width:136px}.bk{width:136px;height:200px}.brow{gap:150px 18px;padding:0 18px}.cdp img{width:150px}.catslot img{width:92px}.tag{width:132px;left:2px}
+.catslot button{background:none;border:0;padding:0;cursor:pointer;display:block}.catslot button.hop{animation:mhop .35s ease}
+@keyframes mhop{0%,100%{transform:translateY(0)}40%{transform:translateY(-14px)}}
+.bk.glow{position:relative;animation:stglow 3.2s ease-in-out infinite}
+.bk.glow .bkt{text-shadow:0 0 6px #ff3040,0 0 14px #c0001a}
+@keyframes stglow{0%,100%{box-shadow:inset 8px 0 0 rgba(0,0,0,.28),4px 0 0 #120606,0 0 14px 2px rgba(255,30,45,.55)}45%{box-shadow:inset 8px 0 0 rgba(0,0,0,.28),4px 0 0 #120606,0 0 30px 8px rgba(255,30,45,.8)}50%{box-shadow:inset 8px 0 0 rgba(0,0,0,.28),4px 0 0 #120606,0 0 6px 1px rgba(255,30,45,.3)}54%{box-shadow:inset 8px 0 0 rgba(0,0,0,.28),4px 0 0 #120606,0 0 28px 7px rgba(255,30,45,.8)}}
+@media (prefers-reduced-motion:reduce){.bk.glow,.s-glow{animation:none!important}}
+.backlink{margin:0 0 14px}.backlink a{color:var(--b);font-weight:700}
+.sbook{background:#070304;border:2px solid #3a0a0c;border-radius:12px;padding:14px 14px 10px;box-shadow:0 0 40px rgba(200,0,20,.28),inset 0 0 60px rgba(120,0,10,.25)}
+.stabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 6px 10px}
+.stabs button{background:#1a0608;color:#ff6a6f;border:1px solid #5a1015;border-radius:6px 6px 0 0;padding:6px 12px;font:600 13px Georgia,serif;cursor:pointer;text-shadow:0 0 6px rgba(255,40,50,.6)}
+.stabs button.on,.stabs button:hover{background:#3a0a0e;color:#ffd0d0;box-shadow:0 0 12px rgba(255,30,45,.5)}
+.spread{display:grid;grid-template-columns:1fr 1fr}
+.spg{height:min(560px,calc(100vh - 290px));min-height:380px;overflow:hidden;padding:26px 30px;background:linear-gradient(180deg,#14080a,#0b0405);color:#ef5a60;font:16px/1.6 Georgia,'Times New Roman',serif;text-shadow:0 0 5px rgba(255,40,50,.45)}
+#spL{border-right:1px solid #2a0507;box-shadow:inset -18px 0 24px -18px #000;border-radius:6px 0 0 6px}#spR{box-shadow:inset 18px 0 24px -18px #000;border-radius:0 6px 6px 0}
+.smeasure{position:absolute;left:-9999px;top:0;visibility:hidden;width:calc(min(1240px,100vw) / 2 - 80px);height:auto}
+.spg p{margin:0 0 12px}.spg h4{margin:16px 0 6px;font:700 13px/1.2 'Courier New',monospace;letter-spacing:.12em;text-transform:uppercase;color:#ff8a8e}
+.spg h5{margin:6px 0 6px;font-size:14px;color:#ffb0b2}.s-small{font-size:13px;color:#c0474c}
+.s-glow{color:#0c0405;-webkit-text-stroke:1.3px #ff3b44;text-shadow:0 0 8px #ff2a35,0 0 22px #b3001b;animation:sflick 7s infinite}
+@keyframes sflick{0%,92%,100%{opacity:1}93%{opacity:.55}94%{opacity:1}96%{opacity:.7}97%{opacity:1}}
+.s-titlepg{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.s-titlepg h1{font:700 clamp(34px,4.4vw,52px)/1.05 Georgia,serif;letter-spacing:.04em;margin:18px 0 8px}
+.s-sa{font-size:96px}.s-sub{letter-spacing:.2em;text-transform:uppercase;font:13px 'Courier New',monospace;color:#ff8a8e}
+.s-h{font:700 30px Georgia,serif;margin:0 0 16px}
+.s-toc{list-style:none;padding:0;margin:0;counter-reset:t}.s-toc li{counter-increment:t;border-bottom:1px dashed #4a0d12}
+.s-toc button{all:unset;cursor:pointer;display:flex;justify-content:space-between;gap:12px;width:100%;padding:10px 0;color:#ff7a7f}.s-toc button span::before{content:counter(t) ". "}
+.s-toc button:hover{color:#ffd0d0}.s-toc em{font-size:13px;color:#c0474c;white-space:nowrap}
+.s-date{font:italic 14px Georgia,serif;color:#c0474c;margin:0}.s-etitle{font:700 26px/1.2 Georgia,serif;color:#ff4b53;margin:4px 0 8px;text-shadow:0 0 10px rgba(255,40,50,.6)}
+.s-chips span{display:inline-block;font-size:12px;padding:2px 10px;border:1px solid #ff3b44;border-radius:20px;margin:0 6px 4px 0}
+.s-edit{margin-top:6px;background:#3a0a0e;color:#ffd0d0;border:1px solid #ff3b44;border-radius:6px;padding:4px 10px;cursor:pointer}
+.s-cont{font:italic 13px Georgia,serif;color:#a0343a;margin:0 0 10px}.s-blank{text-align:center;margin-top:45%;color:#6a1a1f}
+.s-thumbs{display:flex;flex-wrap:wrap;gap:10px}.s-thumbs a{width:130px;color:#ef8a8e;text-decoration:none;font-size:12px;line-height:1.25;text-shadow:none}.s-thumbs img{display:block;width:100%;aspect-ratio:360/259;object-fit:cover;object-position:top;border:1px solid #ff3b44;border-radius:3px;margin-bottom:3px;filter:saturate(.85)}
+.s-links a{color:#ff9a9e;font-weight:700}
+.snav{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:10px;color:#c0474c;font:13px 'Courier New',monospace}
+.snav button{background:#1a0608;color:#ff6a6f;border:1px solid #5a1015;border-radius:6px;padding:6px 14px;cursor:pointer;font:600 14px Georgia,serif}.snav button:disabled{opacity:.35;cursor:default}
+#slOwner{margin-top:16px}#slform{margin-top:12px}
+@media (max-width:759px){.spread{grid-template-columns:1fr}#spL{border-radius:6px;border-right:0}.spg{padding:22px 20px}.smeasure{width:calc(100vw - 80px)}}
 </style>
 </head>
 <body>
@@ -152,7 +190,7 @@ img.walker.cat{height:58%}
         <a class="ico" href="#teac-960"><i data-spr="pocket"></i>TEAC 960 portfolio</a>
         <a class="ico wide" href="#making-of"><i data-spr="vhs"></i>Behind the scenes</a>
         <a class="ico" href="#about"><i data-spr="d20"></i>About David</a>
-        <a class="ico" href="#writing"><i data-spr="comic"></i>Writing &amp; media</a>
+        <a class="ico" href="#writing"><i data-spr="comic"></i>Writing &amp; Media</a>
         <a class="ico" href="#greenhouse"><i data-spr="plant"></i>The Greenhouse</a>
         <a class="ico wide" href="#transform"><i data-spr="eletf"></i>10(D) 8(Re)</a>
         <a class="ico wide" href="#cats"><i data-spr="cats"></i>Miyu &amp; Watts</a>
@@ -578,46 +616,44 @@ details.note div{font-size:16px}
 <main class="view" data-v="writing" hidden style="position:relative;overflow-x:clip">
 <div class="wrap">
   <section class="phead" style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
-    <img class="me" src="img/d2-happy.png" alt="Pixel David grinning" style="width:clamp(100px,12vw,140px)"><img class="me" src="img/wx-yarn.png" alt="Watts batting a ball of red yarn" style="width:clamp(80px,9vw,110px)">
-    <div><p class="px" style="color:var(--b);margin:0">Issue #1</p><h1 style="margin-top:8px">Writing &amp; media</h1></div>
+    <img class="me" src="img/d2-happy.png" alt="Pixel David grinning" style="width:clamp(80px,9vw,108px)"><img class="me" src="img/wx-yarn.png" alt="Watts batting a ball of red yarn" style="width:clamp(64px,7vw,86px)">
+    <div><h1 style="margin:0">Writing &amp; Media</h1></div>
   </section>
   <p class="lede" style="font-size:20px;color:var(--mut);max-width:60ch;margin:0 0 26px">My writing shelf. Pick a book.</p>
   <div class="bshelf">
     <div class="brow">
-      <div class="bslot"><button type="button" class="bk on" data-p="letters" style="--c:#6e1717"><span class="bkt">The Scarlet Letters</span><span class="sa sm" aria-hidden="true">AI</span><span class="bks">a teacher’s AI diary</span></button>
+      <div class="bslot"><a class="bk glow" href="#letters" style="--c:#6e1717"><span class="bkt">The Scarlet Letters</span><span class="sa sm" aria-hidden="true">AI</span><span class="bks">a teacher’s AI diary</span></a>
         <div class="tag"><b>Blog</b>My AI diary: what AI did, what I did, and whether I’d do it again.</div></div>
       <div class="bslot"><a class="bk" href="#library" style="--c:#1d4a37"><span class="bkt">The Scrolls of Articles</span><img src="img/owl.png" alt="" style="width:80px"><span class="bks">TEAC 960</span></a>
         <div class="tag"><b>TEAC 960</b>The readings that mattered, with my analogies. Kept by a wise old owl.</div></div>
-      <div class="bslot"><button type="button" class="bk" data-p="insight" style="--c:#272c5c"><span class="bkt">Student Insight</span><img src="img/prop-crystal.png" alt="" style="width:80px"><span class="bks">from Tiger’s Eye News</span></button>
+      <div class="bslot"><a class="bk" href="#insight" style="--c:#272c5c"><span class="bkt">Student Insight</span><img src="img/prop-crystal.png" alt="" style="width:80px"><span class="bks">from Tiger’s Eye News</span></a>
         <div class="tag"><b>Student voices</b>What my journalism students are writing about AI.</div></div>
-      <div class="bslot"><button type="button" class="bk binder" data-p="binder" style="--c:#2c6a3c"><span class="bkt">The Research Binder</span><img src="img/prop-cards.png" alt="" style="width:92px"><span class="bks">collect them all</span></button>
+      <div class="bslot"><a class="bk binder" href="#binder" style="--c:#2c6a3c"><span class="bkt">The Research Binder</span><img src="img/prop-cards.png" alt="" style="width:92px"><span class="bks">collect them all</span></a>
         <div class="tag"><b>My research</b>Articles I’m reading for my dissertation, as cards with my notes.</div></div>
-      <div class="bslot cdslot"><button type="button" class="cdp" data-p="pod" aria-label="Podcast"><img src="img/prop-cdplayer.png" alt=""></button>
+      <div class="bslot cdslot"><a class="cdp" href="#podcast" aria-label="Podcast"><img src="img/prop-cdplayer.png" alt=""></a>
         <div class="tag"><b>Podcast</b>Coming soon. Conversations about teaching with and around AI.</div></div>
-      <div class="bslot catslot" aria-hidden="true"><img src="img/mx-sparkling.png" alt=""></div>
+      <div class="bslot catslot"><button type="button" id="shelfMiyu" aria-label="Poke Miyu"><img src="img/mx-sparkling.png" alt="Miyu sitting on the bookshelf"></button></div>
     </div>
   </div>
-  <div class="wpanel" id="wp-letters">
-  <section class="scarlet" aria-labelledby="slh">
-    <div class="slhead"><span class="sa" aria-hidden="true">AI</span><div>
-      <p class="px" style="color:#e2a64a;margin:0">A teacher’s AI diary</p>
-      <h2 id="slh">The Scarlet Letters</h2>
-      <p>Hester Prynne had to wear her A. I’m choosing to wear mine. At first I felt a sense of guilt using AI. Not anymore. Like Emma Stone’s character in <i>Easy A</i>, I’m wearing my scarlet AI with a little bit of honor. I’d rather get down and dirty figuring out what’s going on than ignore the elephAInt in the room.</p>
-      <p>This is a running diary of how I actually use AI as a teacher: building Canvas pages, giving feedback on student work, planning lessons and running a newsroom. Each letter says what AI did, what I did, and whether I’d do it again.</p>
-      <p class="slsmall">No private student information appears here. Any student work shown was already published on Tiger’s Eye News.</p>
-    </div></div>
-    <div id="slform" hidden></div>
-    <div id="letters"></div>
-  </section>
+  
+</div>
+</main>
+<main class="view" data-v="letters" hidden style="position:relative;overflow-x:clip">
+<div class="wrap">
+  <p class="backlink"><a href="#writing">← Back to the shelf</a></p>
+  <div class="sbook" aria-label="The Scarlet Letters, an AI diary">
+    <nav class="stabs" id="stabs" aria-label="Diary entries"></nav>
+    <div class="spread" id="spread"><div class="spg" id="spL"></div><div class="spg" id="spR"></div></div>
+    <div class="snav"><button type="button" id="sPrev" aria-label="Previous pages">‹ Prev</button><span id="sNum"></span><button type="button" id="sNext" aria-label="Next pages">Next ›</button></div>
   </div>
-  <section class="wpanel wbox" id="wp-insight" hidden>
-    <div class="slhead"><img src="img/prop-crystal.png" alt="" class="wpix"><div>
-      <p class="px" style="color:var(--b);margin:0">From Tiger’s Eye News</p><h2>Student Insight</h2>
-      <p>My students cover AI too. Tiger’s Eye News is the student news site I advise at Fremont High, and its staff writes news stories and opinion pieces about AI in their own words.</p>
-      <p><a class="ghbtn" href="https://tigerseyenews.org/?s=AI" target="_blank" rel="noopener">Read their AI stories on Tiger’s Eye News ↗</a></p>
-    </div></div>
-  </section>
-  <section class="wpanel wbox" id="wp-binder" hidden>
+  <div class="spg smeasure" id="spM" aria-hidden="true"></div>
+  <div id="slOwner" hidden><button type="button" class="ghbtn" id="slToggle">Write a new letter</button><div id="slform" hidden></div></div>
+</div>
+</main>
+<main class="view" data-v="binder" hidden style="position:relative;overflow-x:clip">
+<div class="wrap">
+  <p class="backlink"><a href="#writing">← Back to the shelf</a></p>
+  <section class="wpanel wbox" id="wp-binder">
     <div class="slhead"><img src="img/prop-cards.png" alt="" class="wpix"><div>
       <p class="px" style="color:var(--b);margin:0">My research</p><h2>The Research Binder</h2>
       <p>Articles I’m reading for my dissertation research, one card each, with my notes. Follow a card’s link to read the article yourself.</p>
@@ -625,7 +661,24 @@ details.note div{font-size:16px}
     <div id="cform" hidden></div>
     <div id="cards"></div>
   </section>
-  <section class="wpanel wbox" id="wp-pod" hidden>
+</div>
+</main>
+<main class="view" data-v="insight" hidden style="position:relative;overflow-x:clip">
+<div class="wrap">
+  <p class="backlink"><a href="#writing">← Back to the shelf</a></p>
+  <section class="wpanel wbox" id="wp-insight">
+    <div class="slhead"><img src="img/prop-crystal.png" alt="" class="wpix"><div>
+      <p class="px" style="color:var(--b);margin:0">From Tiger’s Eye News</p><h2>Student Insight</h2>
+      <p>My students cover AI too. Tiger’s Eye News is the student news site I advise at Fremont High, and its staff writes news stories and opinion pieces about AI in their own words.</p>
+      <p><a class="ghbtn" href="https://tigerseyenews.org/?s=AI" target="_blank" rel="noopener">Read their AI stories on Tiger’s Eye News ↗</a></p>
+    </div></div>
+  </section>
+</div>
+</main>
+<main class="view" data-v="podcast" hidden style="position:relative;overflow-x:clip">
+<div class="wrap">
+  <p class="backlink"><a href="#writing">← Back to the shelf</a></p>
+  <section class="wpanel wbox" id="wp-pod">
     <div class="slhead"><img src="img/prop-cdplayer.png" alt="" class="wpix"><div>
       <p class="px" style="color:var(--b);margin:0">Podcast</p><h2>Coming soon</h2>
       <p>Conversations about teaching with and around AI. The CD player is warming up.</p>
@@ -1303,24 +1356,61 @@ let qLive=false;fetch('data/remakes.json').then(r=>r.json()).then(j=>{if(!qLive)
   db.collection('remakes').onSnapshot(snap=>{const o={};snap.docs.forEach(d=>{o[d.id]=d.data()});qA=o;qLive=true;
     if(document.activeElement&&document.activeElement.closest&&document.activeElement.closest('#quests .tend'))return;qRender()},()=>{});}catch(e){}})();
 
-// ---------- Scarlet Letters ----------
+// ---------- Scarlet Letters (book) ----------
 const SLK=['Canvas pages','Student feedback','Lesson planning','Newsroom','Admin and email','Other'];
-let slA={},slOwner=false,slDb=null,slLive=false,slEdit=null;
+let slA={},slOwner=false,slDb=null,slLive=false,slEdit=null,slPages=[],slStart={},slAt=0;
 const slDate=d=>{try{return new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}catch(e){return d}};
-function slGal(l){if(!Array.isArray(l.gallery)||!l.gallery.length)return '';
-  const safe=x=>/^img\/letters\/[\w\/.-]+$/.test(x||'');
-  return `<h4>Gallery</h4>${l.galleryNote?`<p class="gnote">${esc(l.galleryNote)}</p>`:''}<div class="lgal">${l.gallery.map(g=>`<div class="gg"><h5>${esc(g.t||'')}</h5><div class="gthumbs">${(g.items||[]).filter(i=>safe(i.src)&&safe(i.thumb)).map(i=>`<a class="gt" href="${esc(i.src)}" target="_blank" rel="noopener"><img src="${esc(i.thumb)}" alt="${esc(i.cap||'')}" loading="lazy"><span>${esc(i.cap||'')}</span></a>`).join('')}</div></div>`).join('')}</div>${safe(l.pdf)?`<p class="llink"><a href="${esc(l.pdf)}" target="_blank" rel="noopener">Read the whole chat (PDF) ↗</a></p>`:''}`}
+const slShort=d=>{try{return new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})}catch(e){return d}};
+const slSafe=x=>/^img\/letters\/[\w\/.-]+$/.test(x||'');
+const slParas=t=>String(t||'').split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
+function slList(){return Object.entries(slA).map(([id,v])=>({id,...v})).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||(b.id>a.id?1:-1))}
+function slBlocks(l){
+  const B=[`<div class="s-ehead"><p class="s-date">${esc(slDate(l.date||''))}</p><h2 class="s-etitle">${esc(l.title||'Untitled letter')}</h2><p class="s-chips">${[l.kind,l.tool].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</p>${slOwner?`<button type="button" class="s-edit" data-l="${esc(l.id)}">Edit this letter</button>`:''}</div>`];
+  const sec=(h,t)=>{slParas(t).forEach((x,i)=>B.push({pre:i===0?`<h4>${h}</h4>`:'',text:x}))};
+  sec('Backstory',l.backstory);sec('What AI did',l.ai);sec('What I did',l.me);sec('Would I do it again?',l.take);
+  if(Array.isArray(l.gallery)&&l.gallery.length){B.push(`<h4>Gallery</h4>${l.galleryNote?`<p class="s-small">${esc(l.galleryNote)}</p>`:''}`);
+    l.gallery.forEach(g=>B.push(`<div class="s-gg"><h5>${esc(g.t||'')}</h5><div class="s-thumbs">${(g.items||[]).filter(i=>slSafe(i.src)&&slSafe(i.thumb)).map(i=>`<a href="${esc(i.src)}" target="_blank" rel="noopener"><img src="${esc(i.thumb)}" alt="${esc(i.cap||'')}" loading="lazy"><span>${esc(i.cap||'')}</span></a>`).join('')}</div></div>`))}
+  const links=[slSafe(l.pdf)?`<a href="${esc(l.pdf)}" target="_blank" rel="noopener">Read the whole chat (PDF) ↗</a>`:'',/^https?:\/\//i.test(l.link||'')?`<a href="${esc(l.link)}" target="_blank" rel="noopener">Open the original chat ↗</a>`:''].filter(Boolean);
+  if(links.length)B.push(`<p class="s-links">${links.join('<br>')}</p>`);
+  return B;
+}
+function slPaginate(){
+  const M=$('#spM'),L=slList(),P=$('#spL');M.style.boxSizing='border-box';M.style.width=P.offsetWidth+'px';M.style.height=P.offsetHeight+'px';
+  const pages=[];slStart={};
+  pages.push(`<div class="s-titlepg"><span class="sa s-sa" aria-hidden="true">AI</span><h1 class="s-glow">The Scarlet Letters</h1><p class="s-sub">a teacher’s AI diary</p></div>`);
+  pages.push(`<p>Hester Prynne had to wear her A. I’m choosing to wear mine. At first I felt a sense of guilt using AI. Not anymore. Like Emma Stone’s character in <i>Easy A</i>, I’m wearing my scarlet AI with a little bit of honor. I’d rather get down and dirty figuring out what’s going on than ignore the elephAInt in the room.</p><p>This is a running diary of how I actually use AI as a teacher: building Canvas pages, giving feedback on student work, planning lessons and running a newsroom. Each letter says what AI did, what I did, and whether I’d do it again.</p><p class="s-small">No private student information appears here. Any student work shown was already published on Tiger’s Eye News.</p>`);
+  pages.push(`<h2 class="s-glow s-h">Contents</h2>`+(L.length?`<ol class="s-toc">${L.map(l=>`<li><button type="button" data-go="${esc(l.id)}"><span>${esc(l.title||'Untitled letter')}</span><em>${esc(slDate(l.date||''))}</em></button></li>`).join('')}</ol>`:`<p>The first letter is still being written.</p>`));
+  L.forEach(l=>{
+    if(pages.length%2)pages.push('<p class="s-blank">✦</p>');
+    slStart[l.id]=pages.length;let cur='';const cont=`<p class="s-cont">${esc(l.title||'')}, continued</p>`;
+    const fits=h=>{M.innerHTML=h;return M.scrollHeight<=M.clientHeight+2};
+    slBlocks(l).forEach(blk=>{
+      if(typeof blk==='string'){if(cur&&!fits(cur+blk)){pages.push(cur);cur=cont+blk}else cur+=blk;return}
+      let sents=blk.text.match(/[^.!?]+[.!?]+["”')]*\s*|[^.!?]+$/g)||[blk.text],pre=blk.pre;
+      while(sents.length){let k=0;while(k<sents.length&&fits(cur+pre+`<p>${esc(sents.slice(0,k+1).join('').trim())}</p>`))k++;
+        if(k===0){if(cur.replace(cont,'')){pages.push(cur);cur=cont;continue}k=1}
+        cur+=pre+`<p>${esc(sents.slice(0,k).join('').trim())}</p>`;pre='';sents=sents.slice(k);if(sents.length){pages.push(cur);cur=cont}}
+    });
+    if(cur)pages.push(cur);
+  });
+  if(pages.length%2)pages.push('<p class="s-blank">✦ the end, for now ✦</p>');
+  slPages=pages;M.innerHTML='';
+}
+const slTwo=()=>matchMedia('(min-width:760px)').matches;
+function slShow(){
+  const two=slTwo(),n=slPages.length;slAt=Math.max(0,Math.min(slAt,n-1));if(two)slAt-=slAt%2;
+  $('#spL').innerHTML=slPages[slAt]||'';$('#spR').innerHTML=two?(slPages[slAt+1]||''):'';$('#spR').hidden=!two;
+  $('#sNum').textContent=two?`${slAt+1}–${Math.min(n,slAt+2)} of ${n}`:`${slAt+1} of ${n}`;
+  $('#sPrev').disabled=slAt<=0;$('#sNext').disabled=slAt+(two?2:1)>=n;
+  const ids=Object.keys(slStart);let curId='toc';ids.forEach(id=>{if(slStart[id]<=slAt+(two?1:0))curId=id});if(slAt<2&&!two||slAt<2)curId=slAt<2?'cover':curId;
+  $('#stabs').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.go===curId||(curId==='toc'&&b.dataset.go==='toc'&&slAt>=2)));
+}
 function slRender(){
-  const L=Object.entries(slA).map(([id,v])=>({id,...v})).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||(b.id>a.id?1:-1));
-  $('#letters').innerHTML=L.length?L.map(l=>`<article class="letter" data-l="${esc(l.id)}"><span class="seal" aria-hidden="true">AI</span>
-    <p class="ld">${esc(slDate(l.date||''))}</p><h3>${esc(l.title||'Untitled letter')}</h3>
-    ${l.kind?`<span class="lk">${esc(l.kind)}</span>`:''}${l.tool?`<span class="lk">${esc(l.tool)}</span>`:''}
-    ${l.backstory?`<h4>Backstory</h4><p>${esc(l.backstory)}</p>`:''}${l.ai?`<h4>What AI did</h4><p>${esc(l.ai)}</p>`:''}${l.me?`<h4>What I did</h4><p>${esc(l.me)}</p>`:''}${l.take?`<h4>Would I do it again?</h4><p>${esc(l.take)}</p>`:''}${slGal(l)}${/^https?:\/\//i.test(l.link||'')?`<p class="llink"><a href="${esc(l.link)}" target="_blank" rel="noopener">Open the original chat ↗</a></p>`:''}
-    ${slOwner?`<button type="button" class="ghbtn ledit">Edit this letter</button>`:''}</article>`).join('')
-   :`<p class="slempty">The first letter is still being written.</p>`;
-  const f=$('#slform');f.hidden=!slOwner;if(!slOwner)return;
-  if(f.dataset.built)return;f.dataset.built=1;
-  f.innerHTML=`<div class="tend"><strong>Only you see this.</strong><span>Write a new letter. Leave out student names and student writing.</span>
+  const L=slList();
+  $('#stabs').innerHTML=`<button type="button" data-go="cover">Cover</button><button type="button" data-go="toc">Contents</button>`+L.map(l=>`<button type="button" data-go="${esc(l.id)}" title="${esc(l.title||'')}">${esc(slShort(l.date||''))}</button>`).join('');
+  if(!$('main[data-v="letters"]').hidden){slPaginate();slShow()}else slPages=[];
+  $('#slOwner').hidden=!slOwner;const f=$('#slform');if(!slOwner||f.dataset.built)return;f.dataset.built=1;
+  f.innerHTML=`<div class="tend"><strong>Only you see this.</strong><span>Leave out private student information.</span>
    <div class="row"><label>Date<input type="date" id="slD"></label><label>Kind<select id="slK">${SLK.map(k=>`<option>${k}</option>`).join('')}</select></label><label>Tool<input id="slT" placeholder="Claude, Gemini, a Gem…"></label></div>
    <label>Title<input id="slTi" placeholder="Rebuilding my Canvas welcome page"></label>
    <label>Backstory (optional)<textarea id="slB" rows="3"></textarea></label>
@@ -1331,7 +1421,18 @@ function slRender(){
    <div><button type="button" class="ghbtn" id="slSave">Seal this letter</button> <button type="button" class="ghbtn" id="slNew" hidden>Cancel edit</button> <span class="ghnote" id="slMsg" role="status"></span></div></div>`;
   slClear();
 }
+function slGo(k){if(!slPages.length)slPaginate();slAt=k==='cover'?0:k==='toc'?2:(slStart[k]??0);slShow()}
 function slClear(){slEdit=null;{const t=new Date();$('#slD').value=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')}['slT','slTi','slB','slA','slM','slR','slL'].forEach(i=>$('#'+i).value='');$('#slK').selectedIndex=0;$('#slSave').textContent='Seal this letter';$('#slNew').hidden=true}
+$('#stabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)slGo(b.dataset.go)});
+$('#spread').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){slGo(g.dataset.go);return}
+  const ed=e.target.closest('.s-edit');if(!ed)return;const id=ed.dataset.l,l=slA[id];if(!l)return;
+  $('#slform').hidden=false;slEdit=id;$('#slD').value=l.date||'';$('#slK').value=l.kind||SLK[0];$('#slT').value=l.tool||'';$('#slTi').value=l.title||'';$('#slB').value=l.backstory||'';$('#slA').value=l.ai||'';$('#slM').value=l.me||'';$('#slR').value=l.take||'';$('#slL').value=l.link||'';
+  $('#slSave').textContent='Update this letter';$('#slNew').hidden=false;$('#slform').scrollIntoView({behavior:'smooth',block:'start'})});
+$('#sPrev').addEventListener('click',()=>{slAt-=slTwo()?2:1;slShow()});$('#sNext').addEventListener('click',()=>{slAt+=slTwo()?2:1;slShow()});
+addEventListener('keydown',e=>{if($('main[data-v="letters"]').hidden||/input|textarea|select/i.test(e.target.tagName))return;if(e.key==='ArrowRight'&&!$('#sNext').disabled)$('#sNext').click();if(e.key==='ArrowLeft'&&!$('#sPrev').disabled)$('#sPrev').click()});
+let slRz;addEventListener('resize',()=>{clearTimeout(slRz);slRz=setTimeout(()=>{if(!$('main[data-v="letters"]').hidden){const keep=slAt;slPaginate();slAt=keep;slShow()}},200)});
+addEventListener('hashchange',()=>{if(location.hash==='#letters')setTimeout(()=>{slPaginate();slShow()},30)});
+$('#slToggle').addEventListener('click',()=>{const f=$('#slform');f.hidden=!f.hidden;if(!f.hidden)f.scrollIntoView({behavior:'smooth',block:'start'})});
 $('#slform').addEventListener('click',async e=>{
   if(e.target.id==='slNew'){slClear();$('#slMsg').textContent='';return}
   if(e.target.id!=='slSave')return;const m=$('#slMsg'),b=e.target;
@@ -1340,20 +1441,14 @@ $('#slform').addEventListener('click',async e=>{
   if(!o.title&&!o.ai&&!o.me){m.textContent='Add a title or some notes first.';return}
   const id=slEdit||('L'+Date.now());b.disabled=true;m.textContent='Saving…';
   try{await slDb.doc('letters/'+id).set(slEdit?{...(slA[id]||{}),...o}:o);m.textContent=slEdit?'Letter updated.':'Letter sealed.';slClear()}catch(err){m.textContent='That didn’t save. Try again.'}b.disabled=false});
-$('#letters').addEventListener('click',e=>{const b=e.target.closest('.ledit');if(!b)return;const id=b.closest('.letter').dataset.l,l=slA[id];if(!l)return;
-  slEdit=id;$('#slD').value=l.date||'';$('#slK').value=l.kind||SLK[0];$('#slT').value=l.tool||'';$('#slTi').value=l.title||'';$('#slB').value=l.backstory||'';$('#slA').value=l.ai||'';$('#slM').value=l.me||'';$('#slR').value=l.take||'';$('#slL').value=l.link||'';
-  $('#slSave').textContent='Update this letter';$('#slNew').hidden=false;$('#slform').scrollIntoView({behavior:'smooth',block:'center'})});
 slRender();
 fetch('data/letters.json').then(r=>r.json()).then(j=>{if(!slLive){slA=j;slRender()}}).catch(()=>{});
 (async()=>{try{if(typeof claude==='undefined'||!claude.use)return;const db=await claude.use('db');if(!db)return;slDb=db;
   const u=await claude.use('user');slOwner=(await u?.isOwner?.())??false;slRender();
   db.collection('letters').onSnapshot(snap=>{const o={};snap.docs.forEach(d=>{o[d.id]=d.data()});slA=o;slLive=true;slRender()},()=>{});}catch(e){}})();
-
-// ---------- Writing shelf ----------
-document.querySelectorAll('.bshelf [data-p]').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.bshelf [data-p]').forEach(x=>x.classList.toggle('on',x===b));
-  document.querySelectorAll('.wpanel').forEach(p=>p.hidden=p.id!=='wp-'+b.dataset.p);
-  $('#wp-'+b.dataset.p).scrollIntoView({behavior:'smooth',block:'start'})}));
+// ---------- Shelf Miyu ----------
+{const MY=['mx-sparkling','mx-reading','mx-tea','mx-monocle','mx-books','mx-queen','mx-grooming','mx-butterfly','mx-regal','mx-sleeping'];let mi=0;const b=$('#shelfMiyu');
+ b.addEventListener('click',()=>{mi=(mi+1)%MY.length;const im=b.querySelector('img');im.src='img/'+MY[mi]+'.png';b.classList.remove('hop');void b.offsetWidth;b.classList.add('hop')})}
 // ---------- Research binder ----------
 const CK=['Journal article','Conference paper','Book or chapter','Report','Other'];
 let cA={},cOwner=false,cDb=null,cLive=false,cEdit=null;
@@ -1421,8 +1516,8 @@ const mm=['queen','monocle','tea','sparkling','butterfly','grooming','royal-cush
 $('#mBtn').addEventListener('click',()=>{const m=$('#mme');m.src=IMG('mx-'+mm[mj++%mm.length]);clearTimeout(mt2);mt2=setTimeout(()=>m.src=IMG('mx-idle'),1800)});
 $('#meBtn').addEventListener('click',()=>{const m=$('#me');m.src=IMG(moods[mi++%moods.length]);clearTimeout(mt);mt=setTimeout(()=>m.src=IMG('d2-front-idle'),1600)});
 // ---------- routing ----------
-const V=['home','strands','teac-960','greenhouse','transform','library','arcade','making-of','about','writing','cats'];
-const NAMES={strands:'Strands','teac-960':'TEAC 960',greenhouse:'Greenhouse',transform:'10(D) 8(Re)',library:'Readings',arcade:'Game Den','making-of':'Behind the scenes',about:'About',writing:'Writing & media',cats:'Miyu & Watts'};
+const V=['home','strands','teac-960','greenhouse','transform','library','arcade','making-of','about','writing','cats','letters','binder','insight','podcast'];
+const NAMES={strands:'Strands','teac-960':'TEAC 960',greenhouse:'Greenhouse',transform:'10(D) 8(Re)',library:'Readings',arcade:'Game Den','making-of':'Behind the scenes',about:'About',writing:'Writing & Media',cats:'Miyu & Watts',letters:'The Scarlet Letters',binder:'The Research Binder',insight:'Student Insight',podcast:'Podcast'};
 let first=true;
 function route(){
   const h=location.hash.slice(1),m=h.match(/^strand-([abcd])$/),v=m?'strand':(V.includes(h)?h:'home');
