@@ -116,6 +116,17 @@ img.peek{position:absolute}
 .snav button{background:#1a0608;color:#ff6a6f;border:1px solid #5a1015;border-radius:6px;padding:6px 14px;cursor:pointer;font:600 14px Georgia,serif}.snav button:disabled{opacity:.35;cursor:default}
 #slOwner{margin-top:16px}#slform{margin-top:12px}
 @media (max-width:759px){.spread{grid-template-columns:1fr}#spL{border-radius:6px;border-right:0}.spg{padding:22px 20px}.smeasure{width:calc(100vw - 80px)}}
+
+.byl{position:relative;display:inline-flex;align-items:center;gap:5px;vertical-align:middle;margin:6px 8px 8px 0;padding:3px 8px 3px 5px;border:1.5px solid var(--bc);border-radius:5px;background:#1d1414;color:var(--bc);font:700 11px/1 'Courier New',monospace;letter-spacing:.06em;text-transform:uppercase;cursor:help;white-space:nowrap;text-shadow:none}
+.byl img{height:18px;width:auto;image-rendering:pixelated}.byl b{font-weight:700}
+.byl[data-by="me"]{--bc:#f1c40f}.byl[data-by="both"]{--bc:#7fd1c0}.byl[data-by="ai"]{--bc:#c9a5f5}
+h1+.byl,h2+.byl{display:flex;width:max-content}
+.byl:hover::after,.byl:focus::after{content:attr(data-d);position:absolute;left:0;top:calc(100% + 6px);z-index:30;width:240px;white-space:normal;text-transform:none;letter-spacing:0;font:13px/1.4 system-ui,sans-serif;color:#fff;background:#1d1414;border:1px solid var(--bc);border-radius:6px;padding:8px 10px;box-shadow:0 4px 0 rgba(0,0,0,.5)}
+.spg .byl{background:rgba(40,0,5,.6)}
+.hkey{display:flex;gap:14px;align-items:center}.hkey img.hom{width:84px!important;height:auto!important;max-width:none!important;flex:0 0 84px;image-rendering:pixelated;filter:drop-shadow(0 0 12px rgba(190,140,255,.7));animation:hbob 3s ease-in-out infinite}
+@keyframes hbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.hkey img.hom{animation:none}}
+.flab{color:var(--b);margin-left:6px}
 </style>
 </head>
 <body>
@@ -202,7 +213,7 @@ img.walker.cat{height:58%}
     <div class="p1home">
       <div class="party"><button type="button" id="meBtn" aria-label="Poke Player 1" style="all:unset;cursor:pointer;display:block"><img class="me" id="me" src="img/d2-front-idle.png" alt="Pixel David standing, in a blue jacket and khakis"></button><button type="button" id="wBtn" aria-label="Poke Watts" style="all:unset;cursor:pointer;display:block"><img class="me" id="wme" src="img/wx-idle.png" alt="Watts, an orange tabby in a blue bowtie, dozing"></button><button type="button" id="mBtn" aria-label="Poke Miyu" style="all:unset;cursor:pointer;display:block"><img class="me" id="mme" src="img/mx-idle.png" alt="Miyu, a fluffy seal-and-white cat with blue eyes and a diamond necklace"></button></div>
       <p class="px" style="color:var(--b);margin:0">Player 1 has entered</p>
-      <h1>David M. Stevens</h1>
+      <h1>David M. Stevens</h1><span class="byl" data-by="both"></span>
       <p>High school journalism adviser and EdD student at the University of Nebraska–Lincoln. My research asks how student journalists can use AI ethically and honestly.</p>
       <p>Pick a channel on the TV. The console holds my comprehensive exam strands. The handheld holds what I built in TEAC 960, and the plant holds my AI log. The dragon on the floor guards the readings that mattered, and the old console plays tiny games.</p>
       <p style="font-size:15px">Psst: try clicking me, Watts or Miyu.</p>
@@ -388,7 +399,7 @@ details.note div{font-size:16px}
 <div class="wrap">
   <section class="phead">
     <img class="me emote" src="img/wx-laptop.png" alt="Watts typing on his own laptop" style="width:clamp(80px,10vw,120px);margin-top:40px"><img class="me emote" src="img/d2-laptop.png" alt="Pixel David working on a laptop" style="width:clamp(120px,16vw,200px)"><p class="px" style="color:var(--b)">Fall 2026 · University of Nebraska–Lincoln · Dr. Justin Olmanson</p>
-    <h1>TEAC 960: From Chatbots to Agents</h1>
+    <h1>TEAC 960: From Chatbots to Agents</h1><span class="byl" data-by="ai"></span>
     <p class="lede">A doctoral seminar on agentic AI. These are the tools and games I built for my student journalists. Pick a cartridge, then press A to play it.</p>
     <p class="quote">The person who uses the tool is the person who designed it.</p>
   </section>
@@ -471,7 +482,7 @@ details.note div{font-size:16px}
 <div class="wrap">
   <section class="phead">
     <img class="me emote" src="img/d2-camera.png" alt="Pixel David taking a photo"><div class="vhs"><i data-spr="vhs"></i><span class="px" style="color:var(--b)">Behind the scenes · Tape 1</span></div>
-    <h1>How this site got built</h1>
+    <h1>How this site got built</h1><span class="byl" data-by="both"></span>
     <p class="lede">Rewind to the start. Open any entry to see what happened and who did what.</p>
   </section>
   <ol class="tl">
@@ -493,7 +504,7 @@ details.note div{font-size:16px}
   </ol>
 
   <div class="vhs" style="margin-top:clamp(30px,4vw,50px)"><i data-spr="vhs"></i><span class="px" style="color:var(--b)">Behind the scenes · Tape 2</span></div>
-  <h2 style="font-size:clamp(26px,3vw,34px);margin:14px 0 8px">The sprite saga</h2>
+  <h2 style="font-size:clamp(26px,3vw,34px);margin:14px 0 8px">The sprite saga</h2><span class="byl" data-by="both"></span>
   <p class="lede" style="margin:0 0 20px">How Pixel David, Watts and Miyu got their looks, one round of feedback at a time. The quotes are what I typed to Claude that night.</p>
   <ol class="saga">
     <li><p class="px">Dec 9 · Round 1</p><h3>The reference reel</h3>
@@ -526,7 +537,7 @@ details.note div{font-size:16px}
   <div class="refs"><p class="px" style="color:var(--mut);margin:0">Other examples I pointed Claude to</p><p style="margin:6px 0 0">These aren’t shown here because they’re other artists’ work:</p><ul><li>Stardew Valley character sprites and portraits</li><li>Pokémon overworld trainer sprites</li><li>A sheet of pixel cats that I marked up in red to show which styles I liked and didn’t</li><li>A pixel-art figurine and a few stock pixel characters</li></ul></div>
 
   <div class="vhs" style="margin-top:clamp(30px,4vw,50px)"><i data-spr="vhs"></i><span class="px" style="color:var(--b)">Behind the scenes · Tape 3</span></div>
-  <h2 style="font-size:clamp(26px,3vw,34px);margin:14px 0 8px">Side quests: remaking the art by hand</h2>
+  <h2 style="font-size:clamp(26px,3vw,34px);margin:14px 0 8px">Side quests: remaking the art by hand</h2><span class="byl" data-by="both"></span>
   <p class="lede" style="margin:0 0 8px">I didn’t draw the art on this site. AI did, with me choosing and directing. Since I combined this project with my comps work for Dr. Reeves, I’m going to remake every piece myself and add my own twists as I enter my comps exam era.</p>
   <p style="max-width:70ch;margin:0 0 4px">This list brings me back to the site so I:</p>
   <ol style="max-width:70ch;margin:0 0 8px">
@@ -537,7 +548,7 @@ details.note div{font-size:16px}
   <div class="qbar"><span class="px" id="qcount" style="color:var(--b)">0 of 0 remade</span><span class="bar2"><i id="qbar" style="width:0%"></i></span></div>
   <div class="quests" id="quests"></div>
   <div style="display:flex;align-items:end;gap:16px;margin:20px 0 0 4px"><img class="me" src="img/wx-box.png" alt="Watts peeking out of a cardboard box" style="width:clamp(80px,10vw,120px)"><img class="me" src="img/d2-coffee.png" alt="Pixel David drinking coffee" style="width:clamp(100px,12vw,140px)"><img class="me" src="img/mx-tea.png" alt="Miyu sipping tea" style="width:clamp(70px,8vw,100px)"></div>
-  <h2 style="font-size:clamp(26px,3vw,34px);margin-top:20px">How Claude and I worked together</h2>
+  <h2 style="font-size:clamp(26px,3vw,34px);margin-top:20px">How Claude and I worked together</h2><span class="byl" data-by="both"></span>
   <div class="who">
     <div style="--k:var(--b)"><p class="px" style="color:var(--b);margin:0">My part</p><ul><li>The concept and the retro direction</li><li>Every source: syllabus, strands, tool descriptions</li><li>Picking the look of the sprites and directing every round of changes</li><li>My Canvas pages, screenshots and diary stories</li><li>Rejecting what didn’t feel like me, and catching mistakes, like who really made the sprites</li><li>The final say on every word</li></ul></div>
     <div style="--k:var(--glow)"><p class="px" style="color:var(--glow);margin:0">Claude’s part</p><ul><li>All of the HTML, CSS and JavaScript</li><li>First drafts of page text from my documents</li><li>Cleaning up the sprite files and animating them, like the walk across the carpet</li><li>Drawing the props, icons, games and room décor</li><li>Turning my stories into drafts I edit, and publishing each update to GitHub</li></ul></div>
@@ -567,7 +578,7 @@ details.note div{font-size:16px}
   <section class="phead"><p class="px" style="color:var(--b)">Character sheet</p><h1>About David</h1></section>
   <article class="book sheet" style="max-width:1000px">
     <div>
-      <h2>Player 1</h2>
+      <h2>Player 1</h2><span class="byl" data-by="both"></span>
       <div class="fld"><span>Name</span><span>David M. Stevens</span></div>
       <div class="fld"><span>Class</span><span>High school journalism adviser</span></div>
       <div class="fld"><span>Level</span><span>14 (years teaching high school)</span></div>
@@ -577,13 +588,13 @@ details.note div{font-size:16px}
       <div class="fld"><span>Quest</span><span>EdD (CPED), University of Nebraska–Lincoln</span></div>
       <div class="fld"><span>Companions</span><span style="display:flex;align-items:center;gap:10px"><span style="width:64px;display:block" data-spr="cats"></span><a href="#cats">Miyu and Watts</a></span></div>
       <div class="box"><p style="margin:0">I teach Intro to Journalism and Advanced Journalism, advise the student news site <a href="https://tigerseyenews.org" target="_blank" rel="noopener">Tiger’s Eye News</a> and work with the yearbook staff. I have an MJE and study how student journalists can use AI ethically and honestly.</p></div>
-      <div class="box"><h2>Backstory</h2>
+      <div class="box"><h2>Backstory</h2><span class="byl" data-by="me"></span>
         <p>I graduated from Wayne State College with a degree in Secondary English Education and a minor in Editing and Publishing. I also have a master’s degree in Literacy through Concordia University. Before I accepted my role at FHS, I taught at Scribner-Snyder Community Schools for 7 years and at Tekamah-Herman for 1 year. I attribute my love for teaching journalism to my time at SSCS.</p>
         <p>I accidentally got elected to be a small school representative for the Nebraska High School Press Association in 2016. Since then I have served in various roles, including secretary, vice president and large school representative.</p>
         <p style="margin-bottom:0">I started my MJE through Kent State University in 2021 and completed it in the summer of 2024. I am also certified for JEA Critique Training and JEA Mentor training.</p>
       </div>
       <figure class="polaroid"><img src="img/evo/photo-david.jpg" alt="Photo of David with Watts on his shoulder"><figcaption>Player 1, real-life skin<br>(Watts insisted on joining)</figcaption></figure>
-      <div class="box"><h2>Side quests</h2>
+      <div class="box"><h2>Side quests</h2><span class="byl" data-by="me"></span>
         <p style="margin-bottom:0">I wore many hats as a small school English teacher, sponsoring speech, one act, student council, community service club, plant club, video game club and academic decathlon. As a journalism teacher in a Class A school, I was at first content with having fewer extracurricular responsibilities. However, like I do with crab rangoons at a buffet, I am adding to my plate by co-sponsoring student council and multicultural club in addition to advising photography club.</p>
       </div>
     </div>
@@ -602,10 +613,17 @@ details.note div{font-size:16px}
         </ul>
         <p style="margin-bottom:0">If I’m not teaching, I’m caring for my plants, hanging out with Miyu and Watts, collecting crystals, reading, building Lego sets, or escaping reality by playing D&amp;D or video games, and thinking about teaching.</p>
       </div>
-      <div class="box"><h2>Lore</h2>
+      <div class="box"><h2>Lore</h2><span class="byl" data-by="me"></span>
         <p>In addition to teaching, I am a full-time nerd. As a child, I babysat myself by watching the original Star Wars trilogy on repeat and playing with Star Wars action figures. I am a self-proclaimed expert on the Marvel Cinematic Universe and an avid comic book reader.</p>
         <p>By embracing my inner nerd and love for education, I prioritize making connections with my students and providing a safe space for them to learn and express themselves. My current principal once described his observation of my teaching as “magical,” which is the best compliment I have ever received as a teacher.</p>
         <p style="margin-bottom:0">My yearbook staff thinks it is important for others to know that I am a Scorpio, a Slytherin and (according to a personality quiz they forced me to take) Grumpy Bear.</p>
+      </div>
+      <div class="box" id="labels"><h2>How to read the labels</h2>
+        <div class="hkey"><img src="img/homunculus.png" alt="My homunculus: a little rock creature with amethyst crystals for hair and legs, and two see-through wings" class="hom"><p>I’m the artificer. Claude is my homunculus: a little helper I made that builds what I ask, but only acts on my orders. My research is about honest AI disclosure, so every section of this site wears a label.</p></div>
+        <p style="margin:12px 0 6px"><span class="byl" data-by="me"></span> I wrote it. Claude only fixed typos.</p>
+        <p style="margin:0 0 6px"><span class="byl" data-by="both"></span> My ideas and stories, shaped by Claude. I approved it.</p>
+        <p style="margin:0 0 6px"><span class="byl" data-by="ai"></span> Claude drafted it from my materials. I haven’t rewritten it yet.</p>
+        <p class="s-small" style="color:var(--mut);margin:8px 0 0">When I rewrite a section in my own words, its label changes. The pixel art has its own credits on the Behind the Scenes page.</p>
       </div>
     </div>
   </article>
@@ -624,7 +642,7 @@ details.note div{font-size:16px}
 <div class="wrap">
   <section class="phead" style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
     <img class="me" src="img/d2-happy.png" alt="Pixel David grinning" style="width:clamp(80px,9vw,108px)"><img class="me" src="img/wx-yarn.png" alt="Watts batting a ball of red yarn" style="width:clamp(64px,7vw,86px)">
-    <div><h1 style="margin:0">Writing &amp; Media</h1></div>
+    <div><h1 style="margin:0">Writing &amp; Media</h1><span class="byl" data-by="ai"></span></div>
   </section>
   <p class="lede" style="font-size:20px;color:var(--mut);max-width:60ch;margin:0 0 26px">My writing shelf. Pick a book.</p>
   <div class="bshelf">
@@ -662,7 +680,7 @@ details.note div{font-size:16px}
   <p class="backlink"><a href="#writing">← Back to the shelf</a></p>
   <section class="wpanel wbox" id="wp-binder">
     <div class="slhead"><img src="img/prop-cards.png" alt="" class="wpix"><div>
-      <p class="px" style="color:var(--b);margin:0">My research</p><h2>The Research Binder</h2>
+      <p class="px" style="color:var(--b);margin:0">My research</p><h2>The Research Binder</h2><span class="byl" data-by="ai"></span>
       <p>Articles I’m reading for my dissertation research, one card each, with my notes. Follow a card’s link to read the article yourself.</p>
     </div></div>
     <div id="cform" hidden></div>
@@ -675,7 +693,7 @@ details.note div{font-size:16px}
   <p class="backlink"><a href="#writing">← Back to the shelf</a></p>
   <section class="wpanel wbox" id="wp-insight">
     <div class="slhead"><img src="img/prop-crystal.png" alt="" class="wpix"><div>
-      <p class="px" style="color:var(--b);margin:0">From Tiger’s Eye News</p><h2>Student Insight</h2>
+      <p class="px" style="color:var(--b);margin:0">From Tiger’s Eye News</p><h2>Student Insight</h2><span class="byl" data-by="ai"></span>
       <p>My students cover AI too. Tiger’s Eye News is the student news site I advise at Fremont High, and its staff writes news stories and opinion pieces about AI in their own words.</p>
       <p><a class="ghbtn" href="https://tigerseyenews.org/?s=AI" target="_blank" rel="noopener">Read their AI stories on Tiger’s Eye News ↗</a></p>
     </div></div>
@@ -687,7 +705,7 @@ details.note div{font-size:16px}
   <p class="backlink"><a href="#writing">← Back to the shelf</a></p>
   <section class="wpanel wbox" id="wp-pod">
     <div class="slhead"><img src="img/prop-cdplayer.png" alt="" class="wpix"><div>
-      <p class="px" style="color:var(--b);margin:0">Podcast</p><h2>Coming soon</h2>
+      <p class="px" style="color:var(--b);margin:0">Podcast</p><h2>Coming soon</h2><span class="byl" data-by="ai"></span>
       <p>Conversations about teaching with and around AI. The CD player is warming up.</p>
     </div></div>
   </section>
@@ -713,10 +731,10 @@ details.note div{font-size:16px}
 <main class="view" data-v="cats" hidden style="position:relative;overflow-x:clip">
 <img class="prop" src="img/prop-catzilla.png" alt="" aria-hidden="true" style="left:calc(min(11vw,190px) - 230px);top:300px;width:230px;transform:rotate(-8deg)">
 <div class="wrap">
-  <section class="phead"><img class="me emote" src="img/d2-cats.png" alt="Pixel David petting Watts while Miyu sits beside him" style="width:clamp(150px,20vw,260px)"><p class="px" style="color:var(--b)">Players 2 and 3</p><h1>Miyu &amp; Watts</h1><p class="lede">The two cats who supervised every page of this site, mostly from my shoulder or the laundry.</p></section>
+  <section class="phead"><img class="me emote" src="img/d2-cats.png" alt="Pixel David petting Watts while Miyu sits beside him" style="width:clamp(150px,20vw,260px)"><p class="px" style="color:var(--b)">Players 2 and 3</p><h1>Miyu &amp; Watts</h1><span class="byl" data-by="ai"></span><p class="lede">The two cats who supervised every page of this site, mostly from my shoulder or the laundry.</p></section>
   <div class="catgrid">
-    <article class="catc"><img class="me s" src="img/wx-idle.png" alt="Watts sitting in his blue bowtie"><h2>Watts</h2><p class="px">Class: Shoulder sleeper</p><p>Orange tabby with a white chest and a navy bowtie. Professional loaf.</p><div class="ctitle"><p class="px">Full title, as proclaimed</p><p>Watts, First of His Name, the Fangless, Whose Regular Teefs Chomp with Kibble-Shattering Force, Minister of Thoughts and Purrs, Keeper of Floof Force Trauma, Purrer of Bumbling Thunder, He Who Puts the Wampus in Cattywampus, Tackler of Laps, Anxious Oracle Who Wants Everyone to Know He Cares, Worrier of Worlds, Lord of the Swaying Primordial Pouch That Keeps the World Rotating, the Chonkiest Loaf.</p></div></article>
-    <article class="catc"><img class="me s" src="img/mx-regal.png" alt="Miyu sitting regally in her diamond collar"><h2>Miyu</h2><p class="px">Class: Fluff mage</p><p>Seal-and-white fluff with blue eyes and a diamond on her collar. Naps anywhere soft, including the clean laundry.</p><div class="ctitle"><p class="px">Full title, as proclaimed</p><p>Empress Miyu, First of Her Name, Sovereign of the Universe, Grand Duchess of the Known and Unknown Realms, She of the Light Blue Gemstone Eyes, Summoner of Cthulhu, God’s Own Lapcat, Terror and Tearer of Terrors, Mother of Infinite Furs, Whose Wisps of Fur Travel Far and Wide, Judger of Literally Everyone Ever — Dead, Alive, or Not Yet Conceived, She Who Is Never Bothered, She Who Cannot Hear but Will Be Heard, Purrer of Crunching Snow, Bapper of Ego-Shattering Baps, Six Pounds of Paws That Press Coal into Diamonds and Collapse Reality, Breaker of Houseplant Pots and Confidence, Seeker and Keeper of Heating Pads, Rightful Owner of Your Chair, and the Runt and Last of Her Litter — Who’s Purring Now?</p></div></article>
+    <article class="catc"><img class="me s" src="img/wx-idle.png" alt="Watts sitting in his blue bowtie"><h2>Watts</h2><p class="px">Class: Shoulder sleeper</p><p>Orange tabby with a white chest and a navy bowtie. Professional loaf.</p><div class="ctitle"><p class="px">Full title, as proclaimed</p><span class="byl" data-by="me"></span><p>Watts, First of His Name, the Fangless, Whose Regular Teefs Chomp with Kibble-Shattering Force, Minister of Thoughts and Purrs, Keeper of Floof Force Trauma, Purrer of Bumbling Thunder, He Who Puts the Wampus in Cattywampus, Tackler of Laps, Anxious Oracle Who Wants Everyone to Know He Cares, Worrier of Worlds, Lord of the Swaying Primordial Pouch That Keeps the World Rotating, the Chonkiest Loaf.</p></div></article>
+    <article class="catc"><img class="me s" src="img/mx-regal.png" alt="Miyu sitting regally in her diamond collar"><h2>Miyu</h2><p class="px">Class: Fluff mage</p><p>Seal-and-white fluff with blue eyes and a diamond on her collar. Naps anywhere soft, including the clean laundry.</p><div class="ctitle"><p class="px">Full title, as proclaimed</p><span class="byl" data-by="me"></span><p>Empress Miyu, First of Her Name, Sovereign of the Universe, Grand Duchess of the Known and Unknown Realms, She of the Light Blue Gemstone Eyes, Summoner of Cthulhu, God’s Own Lapcat, Terror and Tearer of Terrors, Mother of Infinite Furs, Whose Wisps of Fur Travel Far and Wide, Judger of Literally Everyone Ever — Dead, Alive, or Not Yet Conceived, She Who Is Never Bothered, She Who Cannot Hear but Will Be Heard, Purrer of Crunching Snow, Bapper of Ego-Shattering Baps, Six Pounds of Paws That Press Coal into Diamonds and Collapse Reality, Breaker of Houseplant Pots and Confidence, Seeker and Keeper of Heating Pads, Rightful Owner of Your Chair, and the Runt and Last of Her Litter — Who’s Purring Now?</p></div></article>
   </div>
   <section class="sheetx"><p class="px" style="color:var(--b);margin:0 0 6px">Watts sticker sheet</p><h2 style="font:clamp(28px,3vw,36px)/1 VT323,monospace;margin-bottom:18px">Sixteen moods of one orange cat</h2><div class="stickers"><figure><img class="me" src="img/wx-idle.png" alt="Watts: sitting"><figcaption>Sitting</figcaption></figure><figure><img class="me" src="img/wx-side-idle.png" alt="Watts: side sit"><figcaption>Side sit</figcaption></figure><figure><img class="me" src="img/wx-walking.png" alt="Watts: walking"><figcaption>Walking</figcaption></figure><figure><img class="me" src="img/wx-running.png" alt="Watts: running"><figcaption>Running</figcaption></figure><figure><img class="me" src="img/wx-stretching.png" alt="Watts: stretching"><figcaption>Stretching</figcaption></figure><figure><img class="me" src="img/wx-sleeping.png" alt="Watts: sleeping"><figcaption>Sleeping</figcaption></figure><figure><img class="me" src="img/wx-sleeping-on-books.png" alt="Watts: book nap"><figcaption>Book nap</figcaption></figure><figure><img class="me" src="img/wx-belly-up.png" alt="Watts: belly up"><figcaption>Belly up</figcaption></figure><figure><img class="me" src="img/wx-box.png" alt="Watts: in a box"><figcaption>In a box</figcaption></figure><figure><img class="me" src="img/wx-bucket.png" alt="Watts: bucket hat"><figcaption>Bucket hat</figcaption></figure><figure><img class="me" src="img/wx-fish.png" alt="Watts: fish"><figcaption>Fish</figcaption></figure><figure><img class="me" src="img/wx-sunglasses.png" alt="Watts: too cool"><figcaption>Too cool</figcaption></figure><figure><img class="me" src="img/wx-surprised.png" alt="Watts: surprised"><figcaption>Surprised</figcaption></figure><figure><img class="me" src="img/wx-yarn.png" alt="Watts: yarn"><figcaption>Yarn</figcaption></figure><figure><img class="me" src="img/wx-tangled.png" alt="Watts: tangled"><figcaption>Tangled</figcaption></figure><figure><img class="me" src="img/wx-laptop.png" alt="Watts: working"><figcaption>Working</figcaption></figure></div></section>
   <section class="sheetx"><p class="px" style="color:var(--b);margin:0 0 6px">Miyu sticker sheet</p><h2 style="font:clamp(28px,3vw,36px)/1 VT323,monospace;margin-bottom:18px">Sixteen moods of one fluffy queen</h2><div class="stickers"><figure><img class="me" src="img/mx-idle.png" alt="Miyu: sitting"><figcaption>Sitting</figcaption></figure><figure><img class="me" src="img/mx-side-idle.png" alt="Miyu: side sit"><figcaption>Side sit</figcaption></figure><figure><img class="me" src="img/mx-walking.png" alt="Miyu: walking"><figcaption>Walking</figcaption></figure><figure><img class="me" src="img/mx-running.png" alt="Miyu: running"><figcaption>Running</figcaption></figure><figure><img class="me" src="img/mx-grooming.png" alt="Miyu: grooming"><figcaption>Grooming</figcaption></figure><figure><img class="me" src="img/mx-sleeping.png" alt="Miyu: sleeping"><figcaption>Sleeping</figcaption></figure><figure><img class="me" src="img/mx-books.png" alt="Miyu: bookish"><figcaption>Bookish</figcaption></figure><figure><img class="me" src="img/mx-reading.png" alt="Miyu: reading"><figcaption>Reading</figcaption></figure><figure><img class="me" src="img/mx-tea.png" alt="Miyu: tea time"><figcaption>Tea time</figcaption></figure><figure><img class="me" src="img/mx-monocle.png" alt="Miyu: monocle"><figcaption>Monocle</figcaption></figure><figure><img class="me" src="img/mx-sparkling.png" alt="Miyu: sparkling"><figcaption>Sparkling</figcaption></figure><figure><img class="me" src="img/mx-regal.png" alt="Miyu: regal"><figcaption>Regal</figcaption></figure><figure><img class="me" src="img/mx-queen.png" alt="Miyu: queen"><figcaption>Queen</figcaption></figure><figure><img class="me" src="img/mx-royal-cushion.png" alt="Miyu: royal cushion"><figcaption>Royal cushion</figcaption></figure><figure><img class="me" src="img/mx-pedestal.png" alt="Miyu: on a pedestal"><figcaption>On a pedestal</figcaption></figure><figure><img class="me" src="img/mx-butterfly.png" alt="Miyu: butterfly"><figcaption>Butterfly</figcaption></figure></div></section>
@@ -786,7 +804,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   <section class="phead">
     <img class="me emote" src="img/d2-thinking.png" alt="Pixel David thinking" style="width:clamp(110px,14vw,170px)">
     <p class="px" style="color:var(--d)">TEAC 960 · AI log · the Greenhouse</p>
-    <h1>Leaves and roots</h1>
+    <h1>Leaves and roots</h1><span class="byl" data-by="both"></span>
     <p class="lede">Every entry in my TEAC 960 AI log is a plant. The leaves are what AI helped me make. The roots are what I understand and can do myself. The jars are glass so you can see both.</p>
     <p class="lede" style="font-size:18px">Academic debt is what happens when the leaves grow faster than the roots. A cutting in water can still grow roots, so each jar lists the debt I’m still paying off.</p>
   </section>
@@ -890,7 +908,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   <section class="phead tfhero">
     <div>
       <p class="px" style="color:var(--b)">Channel 10(D) 8(Re) · Transform &amp; Build</p>
-      <h1>The ElephAInt transforms</h1>
+      <h1>The ElephAInt transforms</h1><span class="byl" data-by="both"></span>
       <p class="lede">Dr. Justin Olmanson developed this framework for teachers who build their own learning technology with AI. I wrote him a reflection about developing a learning tool with the help of AI and magically got summoned into the paper. This page shows the framework, then shows me using it to build this site and the tools on it.</p>
       <div class="cred">
         <p><b>Olmanson, J., Mwayaona, J. S., Seim, S. E. B., &amp; Stevens, D. (2026).</b> Learning technology design and prototyping in the age of agentic AI: The 10(D) 8(Re) framework. <i>Proceedings of EdMedia + Innovate Learning 2026</i>, Edinburgh, UK, May 25–29 (pp. 485–498). AACE.</p>
@@ -906,7 +924,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 
   <section class="mode" aria-labelledby="animalH">
     <p class="px" style="color:var(--glow)">Animal mode</p>
-    <h2 id="animalH">The framework, in plain language</h2>
+    <h2 id="animalH">The framework, in plain language</h2><span class="byl" data-by="ai"></span>
     <p class="lede">AI makes it possible for teachers to build real learning tools without being programmers. The new danger is moving too fast: you can vibe-code something that looks finished before anyone asks whether it teaches anything, or whether the person who built it understands it. 10(D) 8(Re) slows the start down and speeds the learning up. It has 18 stages in three arcs, and each stage brings in the technical skill you need right then, not before.</p>
     <div class="arcs">
       <div class="arc" style="--k:var(--c)"><h3>1. Frame the problem</h3><p>Start with the classroom problem, not the tool.</p><ol><li><b>Detect</b> something worth solving</li><li><b>Deconstruct</b> it through experience, research, theory and existing tools</li><li><b>Define</b> it in one sentence</li></ol></div>
@@ -924,7 +942,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 
   <section class="mode" aria-labelledby="saveH">
     <p class="px" style="color:var(--glow)">Save file · April 16, 2026</p>
-    <h2 id="saveH">Where my thinking started</h2>
+    <h2 id="saveH">Where my thinking started</h2><span class="byl" data-by="me"></span>
     <p class="lede">An excerpt from the reflection I sent Dr. Olmanson, the one that got me onto the paper. I was building Tiger Tale Tracker at the time.</p>
     <div class="save1"><p class="px">LOAD GAME? ▸ YES</p><blockquote>
       <p>Suddenly I started thinking about all the things or functions and tools I can add to my project. I would go to AI, tell it what I wanted to do, and it would spit out code. Granted, a lot of it didn’t work and, as we can see during demo, that it “worked” but it wasn’t that good at it.</p>
@@ -937,7 +955,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   <section class="mode" aria-labelledby="robotH">
     <div class="tfrobot"><div>
     <p class="px" style="color:var(--glow)">Robot mode</p>
-    <h2 id="robotH">My build, stage by stage</h2>
+    <h2 id="robotH">My build, stage by stage</h2><span class="byl" data-by="me"></span>
     <p class="lede">I followed one tool, Ice Ice Maybe, through all 18 stages, from a CodePen experiment to a student app on this site. Step through them and watch the ElephAInt transform. The left screen is the framework. The right page is what I did, in my own words. Dim stages are next levels I haven’t reached yet.</p>
     </div><div class="toywrap">
         <div class="toy" id="toyStep"><img src="img/tf-elephant.png" alt=""><img class="rb" src="img/tf-robot.png" alt=""></div>
@@ -1009,7 +1027,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   <section class="phead">
     <img class="me emote" src="img/d2-reading.png" alt="Pixel David reading a red book" style="width:clamp(110px,13vw,160px)">
     <p class="px" style="color:var(--b)">TEAC 960 · The spellbook</p>
-    <h1>Readings that mattered</h1>
+    <h1>Readings that mattered</h1><span class="byl" data-by="ai"></span>
     <p class="lede">We read a paper or two every week. These are the ones that changed how I think about AI, building tools and my student journalists. Pull a ribbon to flip to a reading.</p>
   </section>
   <div class="tomewrap">
@@ -1029,7 +1047,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   <section class="phead">
     <img class="me emote" src="img/d2-dice.png" alt="Pixel David holding dice" style="width:clamp(100px,12vw,150px)">
     <p class="px" style="color:var(--b)">The ElephAInt Game Den · press start</p>
-    <h1>Five tiny games</h1>
+    <h1>Five tiny games</h1><span class="byl" data-by="ai"></span>
     <p class="lede">Old-school, low-memory and just for fun, starring Watts the Wizard, Miyu the Paladin and me. Each one runs with the keyboard or the on-screen buttons. Pick a cartridge to play.</p>
   </section>
   <section class="dencarts" id="dencarts" aria-label="Game cartridges"></section>
@@ -1037,11 +1055,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 </div>
 </main>
 
-<footer><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><span style="width:54px;display:block" data-spr="cats"></span>The ElephAInt in the Room · comps portfolio and dissertation hub of David M. Stevens</span><span>Pixel art made with ChatGPT and Claude, and I’m remaking it by hand. Every strand includes its own AI-use statement.</span></div></footer>
+<footer><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><span style="width:54px;display:block" data-spr="cats"></span>The ElephAInt in the Room · comps portfolio and dissertation hub of David M. Stevens</span><span>Pixel art made with ChatGPT and Claude, and I’m remaking it by hand. Every strand includes its own AI-use statement. <a href="#about" class="flab">How to read the labels</a></span></div></footer>
 
 <script>
 {
 const $=s=>document.querySelector(s),U=k=>k.toUpperCase();
+const BYL={me:{i:['quill'],t:'My words',d:'I wrote it. Claude only fixed typos.'},both:{i:['quill','homunculus'],t:'Made with my homunculus',d:'My ideas and stories, shaped by Claude. I approved it.'},ai:{i:['homunculus'],t:'Homunculus draft',d:'Claude drafted it from my materials. I haven’t rewritten it yet.'}};
+function BY(k){const b=BYL[k]||BYL.both;return `<span class="byl" data-by="${k in BYL?k:'both'}" tabindex="0" role="note" aria-label="${b.t}: ${b.d}" data-d="${b.d}">${b.i.map(n=>`<img src="img/${n}.png" alt="">`).join('')}<b>${b.t}</b></span>`}
+document.querySelectorAll('.byl[data-by]:empty').forEach(e=>{e.outerHTML=BY(e.dataset.by)});
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // ---------- pixel sprites ----------
 const SP={
@@ -1104,7 +1125,7 @@ const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 function strand(k){
   const i=S.findIndex(s=>s.k===k),s=S[i],art=$('#art');
   art.style.setProperty('--k',s.col);
-  art.innerHTML=`<section class="ts"><img class="me emote" src="img/d2-reading.png" alt="Pixel David reading a red book"><p class="px">Strand ${U(k)} · ${s.cat}</p><h1>${s.title}</h1><p class="sub">${s.sub}</p><div class="by"><span>David M. Stevens</span><span>${s.course}</span><span>${s.prof}</span><span>${s.date}</span></div>${s.draft?'<span class="beta px">Beta build: still in progress</span>':''}<div class="menu scroll" id="menu"></div></section><div style="position:relative;max-width:860px;margin:70px auto 0;height:0">${k==='a'||k==='c'?'<img class="me peek" src="img/mx-reading.png" alt="Miyu reading a red book" style="bottom:-6px;width:clamp(80px,9vw,104px)">':'<img class="me peek" src="img/wx-sleeping-on-books.png" alt="Watts asleep on a stack of books" style="bottom:-6px;width:clamp(90px,10vw,120px)">'}</div><article class="book" id="txt"><p class="load">Loading cartridge…</p></article>`;fillSpr(art);
+  art.innerHTML=`<section class="ts"><img class="me emote" src="img/d2-reading.png" alt="Pixel David reading a red book"><p class="px">Strand ${U(k)} · ${s.cat}</p><h1>${s.title}</h1>${BY('me')}<p class="sub">${s.sub}</p><div class="by"><span>David M. Stevens</span><span>${s.course}</span><span>${s.prof}</span><span>${s.date}</span></div>${s.draft?'<span class="beta px">Beta build: still in progress</span>':''}<div class="menu scroll" id="menu"></div></section><div style="position:relative;max-width:860px;margin:70px auto 0;height:0">${k==='a'||k==='c'?'<img class="me peek" src="img/mx-reading.png" alt="Miyu reading a red book" style="bottom:-6px;width:clamp(80px,9vw,104px)">':'<img class="me peek" src="img/wx-sleeping-on-books.png" alt="Watts asleep on a stack of books" style="bottom:-6px;width:clamp(90px,10vw,120px)">'}</div><article class="book" id="txt"><p class="load">Loading cartridge…</p></article>`;fillSpr(art);
   getData().then(d=>{
     const x=d[k],nx=S[i+1],pv=S[i-1];
     $('#txt').innerHTML=`<details class="note"><summary>AI-use statement</summary><div>${x.stmt}</div></details>${x.ded?`<details class="note"><summary>DediCATion</summary><div>${x.ded}</div></details>`:''}<div class="body">${x.body}</div><nav class="cont" aria-label="More strands">${pv?`<a href="#strand-${pv.k}"><small>◂ Strand ${U(pv.k)}</small><span>${pv.short}</span></a>`:'<a href="#strands"><small>◂ Title screen</small><span>All strands</span></a>'}${nx?`<a href="#strand-${nx.k}"><small>Continue? ▸</small><span>Strand ${U(nx.k)}: ${nx.short}</span></a>`:'<a href="#strands"><small>Game over? ▸</small><span>Back to the title screen</span></a>'}</nav>`;
@@ -1191,7 +1212,7 @@ function ghEntry(){
   const e=P[sel],box=$('#entry');
   if(!e){box.innerHTML=`<p class="px">Pick a plant</p><h2>Click any jar on the shelf</h2><p>Each one opens a full entry from my AI log: the task, the time, the mode, the process, the wait, the result, the boundaries, my reflection and the AI’s take.</p>`;return}
   const s=saved(e),secs=[['The task','task'],['The time','time','l'],['The mode','mode'],['The process','process'],['The wait','wait'],['The result','result','l'],['The boundaries','boundaries','r'],['The reflection','reflection','r'],['AI’s take','take']];
-  box.innerHTML=`<p class="px">Entry ${sel+1} of ${P.length} · ${stg(e.roots).n}</p><h2>${esc(e.title)}</h2><div class="meta"><span>${esc(fmtD(e.date))}</span><span>${esc(e.tool||'')}</span>${s!=null?`<span>${e.actual} min with AI · ${e.without} without${e.est?' (midpoints of my estimates)':''} · about ${s} min saved</span>`:''}</div><p><i>${esc(stg(e.roots).d)}</i></p>`+
+  box.innerHTML=`<p class="px">Entry ${sel+1} of ${P.length} · ${stg(e.roots).n}</p><h2>${esc(e.title)}</h2>${BY('me')}<div class="meta"><span>${esc(fmtD(e.date))}</span><span>${esc(e.tool||'')}</span>${s!=null?`<span>${e.actual} min with AI · ${e.without} without${e.est?' (midpoints of my estimates)':''} · about ${s} min saved</span>`:''}</div><p><i>${esc(stg(e.roots).d)}</i></p>`+
    secs.map(([h,k,t])=>e[k]?`<h3>${h}${t?` <small class="tag-${t}">${t==='l'?'LEAVES':'ROOTS'}</small>`:''}</h3>${paras(e[k])}`:'').join('')+
    `<div class="debt${e.debt&&e.debt.trim()?'':' paid'}"><b>${e.debt&&e.debt.trim()?'Debt I’m still carrying':'No open debt'}</b>${e.debt&&e.debt.trim()?paras(e.debt):''}</div>`+
    (live&&owner?`<div class="tend"><b>Tend this plant (only you see this)</b><label>Roots<select id="tRoots">${STG.map(x=>`<option value="${x.k}"${x.k===e.roots?' selected':''}>${x.n}: ${x.d}</option>`).join('')}</select></label><label>Debt I’m still carrying (clear it when it’s paid off)<textarea id="tDebt" rows="3">${esc(e.debt||'')}</textarea></label><button type="button" class="ghbtn" id="tSave">Water it (save)</button><span class="ghnote" id="tMsg" role="status"></span></div>`:'');
@@ -1301,7 +1322,7 @@ const libOpen=(i,anim)=>{li=i;
   }else{
     const x=LIB[i],ans=(libA[x.k]||'').trim();
     L.innerHTML=`<p class="px">Reading ${i+1} · School of ${x.school}</p><h2>${x.title}</h2><p class="cite">${x.who} (${x.yr}). <i>${x.where}</i>.</p><span class="tag" style="background:${x.col}">${x.peer}</span><h3>The short version</h3><p>${x.sum}</p><h3>The number to remember</h3><p><span class="stat">${x.stat}</span><br>${x.statl}</p><figure class="sketch"><img src="img/sk-${x.ch[0]}.png" alt="Sketch of ${x.ch[1]}"><figcaption><b>${x.ch[1]}</b>${x.ch[2]}</figcaption></figure>`;
-    R.innerHTML=`<p class="px">Why it mattered to me</p><h2>${esc(x.who.split(',')[0].split(' &')[0])} (${x.yr})</h2>`+(ans?paras(ans):`<p style="color:#7a6a58"><i>My reflection on this one is coming soon.</i></p>`)+
+    R.innerHTML=`<p class="px">Why it mattered to me</p><h2>${esc(x.who.split(',')[0].split(' &')[0])} (${x.yr})</h2>${BY('both')}`+(ans?paras(ans):`<p style="color:#7a6a58"><i>My reflection on this one is coming soon.</i></p>`)+
      (libOwner?`<div class="owner2"><b>Only you see this. Questions to answer:</b><ul>${x.q.map(q=>`<li>${q}</li>`).join('')}</ul><label for="libAns"><b>My answer</b> (this is what visitors see)</label><textarea id="libAns">${esc(ans)}</textarea><button type="button" class="ghbtn" id="libSave">Save answer</button><span id="libMsg" role="status" style="font-size:15px;color:#5d4a3a"></span></div>`:'');
   }
   if(anim&&!calm){R.classList.remove('turn');void R.offsetWidth;R.classList.add('turn')}
@@ -1375,7 +1396,7 @@ const slSafe=x=>/^img\/letters\/[\w\/.-]+$/.test(x||'');
 const slParas=t=>String(t||'').split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
 function slList(){return Object.entries(slA).map(([id,v])=>({id,...v})).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||(b.id>a.id?1:-1))}
 function slBlocks(l){
-  const B=[`<div class="s-ehead"><p class="s-date">${esc(slDate(l.date||''))}</p><h2 class="s-etitle">${esc(l.title||'Untitled letter')}</h2><p class="s-chips">${[l.kind,l.tool].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</p>${slOwner?`<button type="button" class="s-edit" data-l="${esc(l.id)}">Edit this letter</button>`:''}</div>`];
+  const B=[`<div class="s-ehead"><p class="s-date">${esc(slDate(l.date||''))}</p><h2 class="s-etitle">${esc(l.title||'Untitled letter')}</h2>${BY(l.by||'both')}<p class="s-chips">${[l.kind,l.tool].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</p>${slOwner?`<button type="button" class="s-edit" data-l="${esc(l.id)}">Edit this letter</button>`:''}</div>`];
   const sec=(h,t)=>{slParas(t).forEach((x,i)=>B.push({pre:i===0?`<h4>${h}</h4>`:'',text:x}))};
   sec('Backstory',l.backstory);sec('What AI did',l.ai);sec('What I did',l.me);sec('Would I do it again?',l.take);
   if(Array.isArray(l.gallery)&&l.gallery.length){B.push(`<h4>Gallery</h4>${l.galleryNote?`<p class="s-small">${esc(l.galleryNote)}</p>`:''}`);
@@ -1388,7 +1409,7 @@ function slPaginate(){
   const M=$('#spM'),L=slList(),P=$('#spL');M.style.boxSizing='border-box';M.style.width=P.offsetWidth+'px';M.style.height=P.offsetHeight+'px';
   const pages=[];slStart={};
   pages.push(`<div class="s-titlepg"><span class="sa s-sa" aria-hidden="true">AI</span><h1 class="s-glow">The Scarlet Letters</h1><p class="s-sub">a teacher’s AI diary</p></div>`);
-  pages.push(`<p>Hester Prynne had to wear her A. I’m choosing to wear mine. At first I felt a sense of guilt using AI. Not anymore. Like Emma Stone’s character in <i>Easy A</i>, I’m wearing my scarlet AI with a little bit of honor. I’d rather get down and dirty figuring out what’s going on than ignore the elephAInt in the room.</p><p>This is a running diary of how I actually use AI as a teacher: building Canvas pages, giving feedback on student work, planning lessons and running a newsroom. Each letter says what AI did, what I did, and whether I’d do it again.</p><p class="s-small">No private student information appears here. Any student work shown was already published on Tiger’s Eye News.</p>`);
+  pages.push(`<p>Hester Prynne had to wear her A. I’m choosing to wear mine. At first I felt a sense of guilt using AI. Not anymore. Like Emma Stone’s character in <i>Easy A</i>, I’m wearing my scarlet AI with a little bit of honor. I’d rather get down and dirty figuring out what’s going on than ignore the elephAInt in the room.</p><p>This is a running diary of how I actually use AI as a teacher: building Canvas pages, giving feedback on student work, planning lessons and running a newsroom. Each letter says what AI did, what I did, and whether I’d do it again.</p><p class="s-small">No private student information appears here. Any student work shown was already published on Tiger’s Eye News.</p>${BY('both')}`);
   pages.push(`<h2 class="s-glow s-h">Contents</h2>`+(L.length?`<ol class="s-toc">${L.map(l=>`<li><button type="button" data-go="${esc(l.id)}"><span>${esc(l.title||'Untitled letter')}</span><em>${esc(slDate(l.date||''))}</em></button></li>`).join('')}</ol>`:`<p>The first letter is still being written.</p>`));
   L.forEach(l=>{
     if(pages.length%2)pages.push('<p class="s-blank">✦</p>');
