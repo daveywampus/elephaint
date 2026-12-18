@@ -1429,10 +1429,11 @@ function slList(){return Object.entries(slA).map(([id,v])=>({id,...v})).sort((a,
 function slBlocks(l){
   const B=[`<div class="s-ehead"><p class="s-date">${esc(slDate(l.date||''))}</p><h2 class="s-etitle">${esc(l.title||'Untitled letter')}</h2>${BY(l.by||'both')}<p class="s-chips">${[l.kind,l.tool].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</p>${slOwner?`<button type="button" class="s-edit" data-l="${esc(l.id)}">Edit this letter</button>`:''}</div>`];
   const sec=(h,t)=>{slParas(t).forEach((x,i)=>B.push({pre:i===0?`<h4>${h}</h4>`:'',text:x}))};
-  sec('Backstory',l.backstory);sec('What AI did',l.ai);sec('What I did',l.me);sec('Would I do it again?',l.take);
+  if(l.note)B.push(`<p class="s-small">${esc(l.note)}</p>`);
+  if(Array.isArray(l.sections))l.sections.forEach(s=>sec(esc(s.h||''),s.text));else{sec('Backstory',l.backstory);sec('What AI did',l.ai);sec('What I did',l.me);sec('Would I do it again?',l.take);}
   if(Array.isArray(l.gallery)&&l.gallery.length){B.push(`<h4>Gallery</h4>${l.galleryNote?`<p class="s-small">${esc(l.galleryNote)}</p>`:''}`);
     l.gallery.forEach(g=>B.push(`<div class="s-gg"><h5>${esc(g.t||'')}</h5><div class="s-thumbs">${(g.items||[]).filter(i=>slSafe(i.src)&&slSafe(i.thumb)).map(i=>`<a href="${esc(i.src)}" target="_blank" rel="noopener"><img src="${esc(i.thumb)}" alt="${esc(i.cap||'')}" loading="lazy"><span>${esc(i.cap||'')}</span></a>`).join('')}</div></div>`))}
-  const links=[slSafe(l.pdf)?`<a href="${esc(l.pdf)}" target="_blank" rel="noopener">Read the whole chat (PDF) ↗</a>`:'',/^https?:\/\//i.test(l.link||'')?`<a href="${esc(l.link)}" target="_blank" rel="noopener">Open the original chat ↗</a>`:''].filter(Boolean);
+  const links=[slSafe(l.pdf)?`<a href="${esc(l.pdf)}" target="_blank" rel="noopener">Read the whole chat (PDF) ↗</a>`:'',/^letters\/[\w.-]+\.html$/.test(l.page||'')?`<a href="${esc(l.page)}" target="_blank" rel="noopener">Read the illustrated letter, with charts ↗</a>`:'',/^https?:\/\//i.test(l.link||'')?`<a href="${esc(l.link)}" target="_blank" rel="noopener">Open the original chat ↗</a>`:''].filter(Boolean);
   if(links.length)B.push(`<p class="s-links">${links.join('<br>')}</p>`);
   return B;
 }
