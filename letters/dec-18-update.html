@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scarlet Letters: Dec 18 update</title>
+<meta name="claude:search" content="An update page to a teacher's blog entry about AI-redesigned Canvas pages. One more student answered the end-of-quarter survey, so the survey charts are redrawn with 13 responses, with a then-and-now comparison and a link back to the original entry. Dark, retro, neon-glow diary style with glowing cyan charts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c0607;--panel:#140a0b;--ink:#f1dada;--soft:#c9a9a9;--red:#ff4d5e;--cy:#4fe3d4;--cy2:#1b8a82;--gray:#5a5f66;--d:#a8324c;--sd:#f0708a;--jj:#ffc857;--line:#3a1d20}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Source Serif 4",Georgia,serif;overflow-x:clip}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+a{color:var(--cy)}
+h1,h2{color:var(--red);text-shadow:0 0 18px rgba(255,77,94,.45)}
+.mono{font-family:"Space Mono",ui-monospace,monospace}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.wrap{max-width:1240px;margin:0 auto;padding:40px 20px 80px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr);gap:32px}}
+header .date{font-style:italic;color:var(--soft);margin:0}
+header h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:.25em 0 .2em}
+header .sub{font-size:20px;color:var(--soft);margin:0 0 18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tags span{border:1px solid var(--red);color:var(--red);border-radius:999px;padding:2px 14px;font-size:15px}
+.key{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:16px 20px;font-size:15px;line-height:1.55}
+.key p{margin:.4em 0}
+.wt{font-size:13px;color:var(--soft);margin:6px 0 0}
+</style>
+
+<style>
+section{margin-top:44px}
+h2{font-family:"Space Mono",monospace;font-size:16px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
+main p{margin:0 0 1.05em}
+.jj{color:var(--jj);font-family:"Space Mono",monospace;font-size:.82em;white-space:nowrap;text-shadow:0 0 10px rgba(255,200,87,.45);cursor:help}
+.ot{color:var(--sd);font-style:italic;font-size:.92em;text-shadow:0 0 10px rgba(240,112,138,.45);cursor:help}
+.cl{color:var(--cy);font-family:"Space Mono",monospace;font-size:.82em;text-shadow:0 0 10px rgba(79,227,212,.5)}
+s{color:var(--soft)}
+.jump{display:inline-block;margin:2px 0 1em;font-family:"Space Mono",monospace;font-size:13px;color:var(--cy);border:1px solid rgba(79,227,212,.5);border-radius:999px;padding:3px 12px;text-decoration:none;box-shadow:0 0 12px rgba(79,227,212,.18)}
+.jump:hover,.jump:focus-visible{background:rgba(79,227,212,.12);outline:none}
+</style><style>
+figure{margin:28px 0 34px;padding:22px 22px 18px;background:#071312;border:1px solid rgba(79,227,212,.35);border-radius:12px;box-shadow:0 0 28px rgba(79,227,212,.12),inset 0 0 40px rgba(79,227,212,.04)}
+figure .fn{font-family:"Space Mono",monospace;font-size:13px;color:var(--cy);margin:0 0 4px;text-shadow:0 0 10px rgba(79,227,212,.6)}
+figure h3{margin:0 0 14px;font-size:22px;line-height:1.2;color:#e8fffc;text-shadow:0 0 14px rgba(79,227,212,.35)}
+figcaption{margin-top:14px;font-size:15px;line-height:1.55;color:#bfe9e4;border-top:1px dashed rgba(79,227,212,.3);padding-top:10px}
+figcaption b{color:var(--cy)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:520px){.pair{grid-template-columns:minmax(0,1fr)}}
+.big{font-size:clamp(40px,7vw,60px);line-height:1;color:var(--cy);font-weight:700;text-shadow:0 0 22px rgba(79,227,212,.7)}
+.big.dim{color:var(--cy2);text-shadow:0 0 14px rgba(27,138,130,.6)}
+.big small{font-size:.4em;color:#9fd6d0;font-weight:400}
+.lbl{font-size:15px;color:#cdeeea;margin:6px 0 10px}
+.track{height:12px;border-radius:6px;background:#0f2422;overflow:hidden}
+.fill{height:100%;border-radius:6px;background:var(--cy);box-shadow:0 0 14px rgba(79,227,212,.8)}
+.fill.dim{background:var(--cy2);box-shadow:0 0 10px rgba(27,138,130,.7)}
+</style><style>
+.dots{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.dot{width:26px;height:26px;border-radius:50%;flex:none}
+.dot.r{background:var(--cy);box-shadow:0 0 12px rgba(79,227,212,.8)}
+.dot.n{border:2px solid var(--cy2)}
+.dot.s{border:2px dashed #6c7a78}
+.dot.x{border:2px dotted #4a4f50}
+.dleg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:#cdeeea}
+.dleg i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+</style><style>
+.likert{display:grid;gap:14px}
+.row .q{font-size:15px;color:#e3fbf8;margin-bottom:5px;display:flex;justify-content:space-between;gap:12px}
+.row .q b{color:var(--cy);font-family:"Space Mono",monospace;font-size:13px;white-space:nowrap;font-weight:400}
+.bar{display:flex;gap:2px;height:26px}
+.seg{display:flex;align-items:center;justify-content:center;font-family:"Space Mono",monospace;font-size:12px;color:#061312;font-weight:700}
+.seg:first-child{border-radius:4px 0 0 4px}.seg:last-child{border-radius:0 4px 4px 0}
+.seg.l{color:#f6eaea}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:#cdeeea;margin-bottom:14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+</style><style>
+.style-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;margin-bottom:12px}
+.style-row .nm{font-size:15px;color:#e3fbf8}
+.style-row .ct{font-family:"Space Mono",monospace;color:var(--cy);font-size:14px}
+.style-row .track{grid-column:1/-1;height:14px}
+</style><style>
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:560px){.quotes{grid-template-columns:minmax(0,1fr)}}
+.qt{margin:0;padding:14px 16px;border-radius:10px;background:#0b1d1b;border-left:3px solid var(--cy);font-style:italic;font-size:16px;line-height:1.5;color:#e8fffc}
+.qt.crit{border-left-color:var(--sd);background:#1a0d10;color:#fbe4e8}
+.qt span{display:block;margin-top:8px;font-style:normal;font-family:"Space Mono",monospace;font-size:12px;color:#9fd6d0}
+.qt.crit span{color:#e3a3b0}
+</style><style>
+aside{position:relative}
+.side{position:sticky;top:20px;display:grid;gap:22px}
+@media(max-width:900px){.side{position:static}}
+.box{border:1px solid rgba(79,227,212,.35);border-radius:12px;padding:16px 18px;background:#071312;box-shadow:0 0 22px rgba(79,227,212,.1)}
+.box h4{margin:0 0 10px;font-family:"Space Mono",monospace;font-size:14px;color:var(--cy);text-shadow:0 0 10px rgba(79,227,212,.6);font-weight:700}
+.box h5{margin:14px 0 6px;font-size:15px;color:#e8fffc;scroll-margin-top:20px}
+.box ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.box li{font-size:14px;line-height:1.45;color:#bfe9e4}
+.box li a{color:var(--cy);text-decoration:none;border-bottom:1px solid rgba(79,227,212,.35)}
+.box li a:hover,.box li a:focus-visible{border-bottom-color:var(--cy);outline:none}
+.box li small{display:block;color:#8fbfba;font-size:13px}
+.box h5:target{color:var(--cy);text-shadow:0 0 12px rgba(79,227,212,.8)}
+@media(min-width:901px){.side .box:last-child{max-height:calc(100vh - 290px);overflow:auto}}
+</style><div class="wrap">
+<main>
+<header>
+  <p style="margin:0 0 14px"><a href="../#letters" style="color:var(--red);font-family:'Space Mono',monospace;font-size:14px">&larr; Back to the Scarlet Letters</a></p>
+  <p class="date">December 27, 2026 &middot; update to the December 18 letter</p>
+  <h1>Update: a 13th student answered</h1>
+  <p class="sub">New numbers for <a href="dec-18.html" class="orig">"Fresh pepper on the mac 'n' cheese"</a></p>
+  <div class="tags"><span>Canvas pages</span><span>Claude</span><span>Student feedback</span><span>Update</span></div>
+  <div class="key">
+    <p><b>Why this page exists.</b> The <a href="dec-18.html" class="orig">December 18 letter</a> stays exactly as it was posted. After it went up, one more student took the survey (on Dec. 20), so the figures are redrawn here with 13 responses instead of 12. The survey is now closed.</p>
+    <p class="wt">Written by Claude: the summary, figures and "Claude's read" notes are Claude's, built from my Q2 course evaluation. The reflection at the end is mine. Student quotes are anonymous.</p>
+  </div>
+</header>
+
+<style>
+.tn{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 4px}
+.tn th,.tn td{padding:8px 10px;border-bottom:1px solid rgba(79,227,212,.2);text-align:left;vertical-align:top}
+.tn th{font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--cy);font-weight:400}
+.tn td{color:#e3fbf8}
+.tn td.n{font-family:"Space Mono",monospace;font-size:14px;white-space:nowrap}
+.tn td.chg{color:#9fd6d0;font-size:14px}
+.tablewrap{overflow-x:auto}
+.refl{border:2px dashed var(--line);border-radius:12px;padding:18px 20px;color:var(--soft);font-style:italic}
+</style>
+
+<section id="changed" style="margin-top:28px">
+<h2>What changed</h2>
+<p>Short version: one more student didn't change the story. Students still found things easily, still preferred colorful pages, and a majority still agreed with every Canvas statement. The one number that moved in a meaningful way is the gap between the Canvas pages and the AI feedback, which got smaller.</p>
+
+<figure id="fig-then-now">
+  <p class="fn">Then and now</p>
+  <h3>12 responses vs. 13 responses</h3>
+  <div class="tablewrap"><table class="tn">
+    <thead><tr><th>Measure</th><th>Dec 18 (12)</th><th>Now (13)</th><th>Change</th></tr></thead>
+    <tbody id="tnBody"></tbody>
+  </table></div>
+  <figcaption><b>Claude's read:</b> The new student agreed with every Canvas statement or stayed neutral, chose colorful pages, and was more enthusiastic about the AI feedback than about the pages. That one response is why the gap in the last row narrowed.</figcaption>
+</figure>
+</section>
+
+<section id="data">
+<h2>The figures, redrawn</h2>
+<p class="wt" style="margin-top:-4px">Figure numbers match the original letter.</p>
+
+<figure id="fig-find">
+  <p class="fn">Fig. 1</p>
+  <h3>Students found things easily. Understanding got less of a boost.</h3>
+  <div class="pair">
+    <div><div class="big">12<small> of 13</small></div><p class="lbl">could easily find assignments and resources</p><div class="track"><div class="fill" style="width:92.3%"></div></div></div>
+    <div><div class="big dim">8<small> of 13</small></div><p class="lbl">said the visual designs helped them understand the information</p><div class="track"><div class="fill dim" style="width:61.5%"></div></div></div>
+  </div>
+  <figcaption><b>Claude's read:</b> The new student agreed they could find things easily but was neutral on whether the designs helped them understand. Finding things is still the highest-rated item on the survey.</figcaption>
+</figure>
+
+<figure id="fig-response">
+  <p class="fn">Fig. 2</p>
+  <h3 id="respH"></h3>
+  <div class="dots" id="respDots"></div>
+  <div class="dleg" id="respLeg"></div>
+  <figcaption id="respCap"></figcaption>
+</figure>
+
+<figure id="fig-ratings">
+  <p class="fn">Fig. 3</p>
+  <h3>A majority still agreed with all six Canvas statements</h3>
+  <div class="legend" id="lg"></div>
+  <div class="likert" id="likert"></div>
+  <figcaption><b>Claude's read:</b> The new student's neutral answers landed on the home page, readability, organization and visual design items. The home page and visual design items are still the softest, at 9 and 8 of 13. Four students marked "strongly agree" on all six, same as before.</figcaption>
+</figure>
+
+<figure id="fig-style">
+  <p class="fn">Fig. 4</p>
+  <h3>10 of 13 chose colorful, customized pages</h3>
+  <div id="styles"></div>
+  <figcaption><b>Claude's read:</b> Still no one chose plain pages.</figcaption>
+</figure>
+
+<figure id="fig-voices">
+  <p class="fn">Fig. 5</p>
+  <h3>One new voice</h3>
+  <div class="quotes" id="quotes"></div>
+  <figcaption><b>Claude's read:</b> Quotes are from the new response, anonymous and as typed. The six quotes in the original letter still stand.</figcaption>
+</figure>
+
+<figure id="fig-seen">
+  <p class="fn">Fig. 6</p>
+  <h3>The pages still got warmer ratings, but the gap narrowed</h3>
+  <div class="pair">
+    <div><div class="big">44%</div><p class="lbl">"Strongly agree" on the Canvas design items (34 of 78 ratings)</p><div class="track"><div class="fill" style="width:43.6%"></div></div></div>
+    <div><div class="big dim">34%</div><p class="lbl">"Strongly agree" on the positive AI-feedback items (22 of 65 ratings)</p><div class="track"><div class="fill dim" style="width:33.8%"></div></div></div>
+  </div>
+  <figcaption><b>Claude's read:</b> The gap went from 15 points to 10. This student gave no "strongly agree" to the pages but three to the AI feedback, because they liked how fast it came. With numbers this small, one student can move a comparison like this a lot, which is a good reason to hold it loosely.</figcaption>
+</figure>
+</section>
+
+<section id="reflection">
+<h2>My reflection</h2>
+<!-- David: write your reflection here, replacing the placeholder paragraph below. -->
+<p class="refl">Coming soon.</p>
+</section>
+</main>
+
+<aside>
+<div class="side">
+  <div class="box">
+    <h4>The original</h4>
+    <ul>
+      <li><a href="dec-18.html" class="orig">Fresh pepper on the mac 'n' cheese</a><small>December 18, 2026, as first posted, with 12 responses.</small></li>
+    </ul>
+  </div>
+  <div class="box">
+    <h4>Figures</h4>
+    <ul>
+      <li><a href="#fig-then-now">Then and now</a></li>
+      <li><a href="#fig-find">1. Finding vs. understanding</a></li>
+      <li><a href="#fig-response">2. Who answered</a></li>
+      <li><a href="#fig-ratings">3. Canvas ratings</a></li>
+      <li><a href="#fig-style">4. Preferred design style</a></li>
+      <li><a href="#fig-voices">5. One new voice</a></li>
+      <li><a href="#fig-seen">6. Pages vs. feedback</a></li>
+    </ul>
+  </div>
+</div>
+</aside>
+</div>
+
+<script>
+{
+  // Who the 13th respondent was. 'active' = one of the 3 active students who hadn't answered; 'sick' = the student who was out sick.
+  const NEW_FROM='active';
+
+  const C={SA:'#4fe3d4',A:'#1b8a82',N:'#5a5f66',D:'#a8324c',SD:'#f0708a'};
+  const names={SA:'Strongly agree',A:'Agree',N:'Neutral',D:'Disagree',SD:'Strongly disagree'};
+  const keys=['SA','A','N','D','SD'];
+  const T=13;
+  const items=[
+    ['I could easily find assignments and resources',[7,5,0,0,1]],
+    ['I liked the designs of the individual pages',[5,6,1,1,0]],
+    ['The pages were easy to read',[7,3,3,0,0]],
+    ['Canvas was organized in a way that made sense',[4,6,3,0,0]],
+    ['I liked the Canvas home page',[5,4,4,0,0]],
+    ['The visual designs helped me understand the information',[6,2,4,1,0]]
+  ];
+  document.getElementById('lg').innerHTML=keys.map(k=>`<span><i style="background:${C[k]}"></i>${names[k]}</span>`).join('');
+  document.getElementById('likert').innerHTML=items.map(([q,v])=>{
+    const agree=v[0]+v[1];
+    const segs=v.map((n,i)=>n?`<div class="seg${i>=1?' l':''}" style="width:${n/T*100}%;background:${C[keys[i]]}" title="${names[keys[i]]}: ${n} of ${T}">${n}</div>`:'').join('');
+    return `<div class="row"><div class="q"><span>${q}</span><b>${agree} of ${T} agree</b></div><div class="bar">${segs}</div></div>`;
+  }).join('');
+
+  const st=[['Colorful, creative and customized pages',10,'var(--cy)'],['No preference',2,'var(--gray)'],['Simple designs with some color',1,'var(--cy2)'],['Plain pages',0,'var(--gray)']];
+  document.getElementById('styles').innerHTML=st.map(([n,c,col])=>`<div class="style-row"><span class="nm">${n}</span><span class="ct">${c}</span><div class="track"><div class="fill" style="width:${c/T*100}%;background:${col};${col==='var(--cy)'?'':'box-shadow:none'}"></div></div></div>`).join('');
+
+  const R=NEW_FROM==='sick'
+    ?{active:16,non:3,sick:0}
+    :{active:15,non:2,sick:1};
+  const pct=Math.round(13/R.active*100);
+  document.getElementById('respH').textContent=`13 of ${R.active} active students answered the survey`;
+  const dots=[...Array(13).fill('r'),...Array(R.non).fill('n'),...Array(R.sick).fill('s'),'x'];
+  document.getElementById('respDots').innerHTML=dots.map(d=>`<span class="dot ${d}"></span>`).join('');
+  document.getElementById('respLeg').innerHTML=[
+    `<span><i style="background:var(--cy)"></i>Responded (13)</span>`,
+    `<span><i style="border:2px solid var(--cy2)"></i>Active, didn't respond (${R.non})</span>`,
+    R.sick?`<span><i style="border:2px dashed #6c7a78"></i>Out sick (${R.sick})</span>`:'',
+    `<span><i style="border:2px dotted #4a4f50"></i>Never attended (1)</span>`].join('');
+  document.getElementById('respCap').innerHTML=`<b>Claude's read:</b> That's ${pct}% of the students actually in the room, up from 80%. One student still moves any percentage by about 8 points.`;
+  const tn=[
+    ['Students who answered',`12 of 15 active`,`13 of ${R.active} active`,`${pct}% (was 80%)`],
+    ['Could easily find assignments','11 of 12','12 of 13','92%, no change'],
+    ['Visual designs helped understanding','8 of 12','8 of 13','67% to 62%'],
+    ['Agreed with all six Canvas statements','Majority on each','Majority on each','No change'],
+    ['"Strongly agree" on all six','4 students','4 students','No change'],
+    ['Chose colorful, customized pages','9 of 12','10 of 13','75% to 77%'],
+    ['"Strongly agree," Canvas design items','34 of 72 (47%)','34 of 78 (44%)','Down 3 points'],
+    ['"Strongly agree," positive AI-feedback items','19 of 60 (32%)','22 of 65 (34%)','Up 2 points'],
+    ['Gap between the two','15 points','10 points','Narrowed']
+  ];
+  document.getElementById('tnBody').innerHTML=tn.map(([a,b,c,d])=>`<tr><td>${a}</td><td class="n">${b}</td><td class="n">${c}</td><td class="chg">${d}</td></tr>`).join('');
+
+  const qs=[
+    ["i liked the colors, i wouldnt change anything",'Canvas'],
+    ["i liked how fast i got feedback because i want to get my feedback right away.",'AI feedback']
+  ];
+  document.getElementById('quotes').innerHTML=qs.map(([t,k])=>`<blockquote class="qt">"${t}"<span>${k}</span></blockquote>`).join('');
+}
+</script>
+</body>
+</html>

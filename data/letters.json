@@ -159,6 +159,21 @@
    }
   ],
   "page": "letters/dec-18.html",
-  "note": "Marks: {JJ: …} is a spelling slip, in honor of Juliet Jensen. <(…)> is a grammar fix from Claude. ((…)) is an honest thought I accidentally typed. The illustrated version has the charts."
+  "note": "Update, Dec. 27: a 13th student answered the survey after this was posted. The new numbers are in the next letter. Marks: {JJ: …} is a spelling slip, in honor of Juliet Jensen. <(…)> is a grammar fix from Claude. ((…)) is an honest thought I accidentally typed. The illustrated version has the charts."
+ },
+ "L1798372800000": {
+  "date": "2026-12-27",
+  "kind": "Student feedback",
+  "tool": "Claude",
+  "by": "ai",
+  "title": "Update: a 13th student answered",
+  "sections": [
+   {
+    "h": "What changed",
+    "text": "One more student took the Q2 survey after the Dec. 18 letter went up, so Claude redrew the figures with 13 responses. The Dec. 18 letter stays as it was posted.\n\nThe story didn't change. 13 of 15 active students answered (87%, up from 80%). 12 of 13 could easily find assignments and resources. 10 of 13 chose colorful, customized pages, and a majority still agreed with every Canvas statement.\n\nThe gap narrowed between the Canvas pages and the AI feedback. \"Strongly agree\" was 34 of 78 ratings (44%) on the Canvas design items and 22 of 65 (34%) on the positive AI-feedback items, a 10-point gap, down from 15."
+   }
+  ],
+  "page": "letters/dec-18-update.html",
+  "note": "Written by Claude from my Q2 course evaluation. My reflection is still to come. The illustrated version has the redrawn charts and a then-and-now table."
  }
 }
