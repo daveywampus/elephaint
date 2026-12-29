@@ -106,6 +106,10 @@ img.peek{position:absolute}
 .s-toc{list-style:none;padding:0;margin:0;counter-reset:t}.s-toc li{counter-increment:t;border-bottom:1px dashed #4a0d12}
 .s-toc button{all:unset;cursor:pointer;display:flex;justify-content:space-between;gap:12px;width:100%;padding:10px 0;color:#ff7a7f}.s-toc button span::before{content:counter(t) ". "}
 .s-toc button:hover{color:#ffd0d0}.s-toc em{font-size:13px;color:#c0474c;white-space:nowrap}
+.s-entry{padding:0 0 12px;margin:0 0 14px;border-bottom:1px dashed #4a0d12}.s-entry:last-child{border-bottom:0}.s-entry h3{margin:2px 0 6px;font:700 21px/1.25 Georgia,serif}
+.s-entry h3 a,.s-entry h3 button{all:unset;cursor:pointer;color:#ff6a70;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-shadow:0 0 10px rgba(255,40,50,.6)}
+.s-entry h3 a:hover,.s-entry h3 button:hover{color:#ffd0d0}.s-entry h3 a:focus-visible,.s-entry h3 button:focus-visible{outline:2px solid #ffd0d0;outline-offset:4px;border-radius:3px}
+.s-entry p{margin:0 0 7px;font-size:15px;line-height:1.5}.s-entry .s-date{font-size:14px;margin:0}
 .s-date{font:italic 14px Georgia,serif;color:#c0474c;margin:0}.s-etitle{font:700 26px/1.2 Georgia,serif;color:#ff4b53;margin:4px 0 8px;text-shadow:0 0 10px rgba(255,40,50,.6)}
 .s-chips span{display:inline-block;font-size:12px;padding:2px 10px;border:1px solid #ff3b44;border-radius:20px;margin:0 6px 4px 0}
 .s-edit{margin-top:6px;background:#3a0a0e;color:#ffd0d0;border:1px solid #ff3b44;border-radius:6px;padding:4px 10px;cursor:pointer}
@@ -1420,11 +1424,13 @@ let qLive=false;fetch('data/remakes.json').then(r=>r.json()).then(j=>{if(!qLive)
 
 // ---------- Scarlet Letters (book) ----------
 const SLK=['Canvas pages','Student feedback','Lesson planning','Newsroom','Admin and email','Other'];
+try{const k=sessionStorage.getItem('slAt');if(k!==null){sessionStorage.removeItem('slAt');setTimeout(()=>{slAt=+k||0;if(slPages.length)slShow()},0)}}catch(x){}
 let slA={},slOwner=false,slDb=null,slLive=false,slEdit=null,slPages=[],slStart={},slAt=0;
 const slDate=d=>{try{return new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}catch(e){return d}};
 const slShort=d=>{try{return new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})}catch(e){return d}};
 const slSafe=x=>/^img\/letters\/[\w\/.-]+$/.test(x||'');
 const slParas=t=>String(t||'').split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
+const slPage=l=>/^letters\/[\w.-]+\.html$/.test(l.page||'');
 function slList(){return Object.entries(slA).map(([id,v])=>({id,...v})).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||(b.id>a.id?1:-1))}
 function slBlocks(l){
   const B=[`<div class="s-ehead"><p class="s-date">${esc(slDate(l.date||''))}</p><h2 class="s-etitle">${esc(l.title||'Untitled letter')}</h2>${BY(l.by||'both')}<p class="s-chips">${[l.kind,l.tool].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</p>${slOwner?`<button type="button" class="s-edit" data-l="${esc(l.id)}">Edit this letter</button>`:''}</div>`];
@@ -1442,8 +1448,14 @@ function slPaginate(){
   const pages=[];slStart={};
   pages.push(`<div class="s-titlepg"><span class="sa s-sa" aria-hidden="true">AI</span><h1 class="s-glow">The Scarlet Letters</h1><p class="s-sub">a teacher’s AI diary</p></div>`);
   pages.push(`<p>Hester Prynne had to wear her A. I’m choosing to wear mine. At first I felt a sense of guilt using AI. Not anymore. Like Emma Stone’s character in <i>Easy A</i>, I’m wearing my scarlet AI with a little bit of honor. I’d rather get down and dirty figuring out what’s going on than ignore the elephAInt in the room.</p><p>This is a running diary of how I actually use AI as a teacher: building Canvas pages, giving feedback on student work, planning lessons and running a newsroom. Each letter says what AI did, what I did, and whether I’d do it again.</p><p class="s-small">No private student information appears here. Any student work shown was already published on Tiger’s Eye News.</p>${BY('both')}`);
-  pages.push(`<h2 class="s-glow s-h">Contents</h2>`+(L.length?`<ol class="s-toc">${L.map(l=>`<li><button type="button" data-go="${esc(l.id)}"><span>${esc(l.title||'Untitled letter')}</span><em>${esc(slDate(l.date||''))}</em></button></li>`).join('')}</ol>`:`<p>The first letter is still being written.</p>`));
-  L.forEach(l=>{
+  // Contents: one title and summary per letter. A title opens the letter's own page. Letters without a page yet open further back in the book.
+  const fitsC=h=>{M.innerHTML=h;return M.scrollHeight<=M.clientHeight+2},cHead=`<h2 class="s-glow s-h">Contents</h2>`;
+  let c=cHead+(L.length?'<p class="s-small">Pick a title to read the letter. Summaries by Claude.</p>':'<p>The first letter is still being written.</p>');
+  L.forEach(l=>{const ti=esc(l.title||'Untitled letter'),own=slPage(l),sm=l.summary||'';
+    const x=`<article class="s-entry"><p class="s-date">${esc(slDate(l.date||''))}</p><h3>${own?`<a href="${esc(l.page)}" data-letter>${ti}</a>`:`<button type="button" data-go="${esc(l.id)}">${ti}</button>`}</h3>${sm?`<p>${esc(sm)}</p>`:''}<p class="s-chips">${[l.kind,l.tool].filter(Boolean).map(k=>`<span>${esc(k)}</span>`).join('')}</p>${slOwner?`<button type="button" class="s-edit" data-l="${esc(l.id)}">Edit this letter</button>`:''}</article>`;
+    if(!fitsC(c+x)&&c.includes('s-entry')){pages.push(c);c=x}else c+=x});
+  pages.push(c);
+  L.filter(l=>!slPage(l)).forEach(l=>{
     if(pages.length%2)pages.push('<p class="s-blank">✦</p>');
     slStart[l.id]=pages.length;let cur='';const cont=`<p class="s-cont">${esc(l.title||'')}, continued</p>`;
     const fits=h=>{M.innerHTML=h;return M.scrollHeight<=M.clientHeight+2};
@@ -1470,7 +1482,7 @@ function slShow(){
 }
 function slRender(){
   const L=slList();
-  $('#stabs').innerHTML=`<button type="button" data-go="cover">Cover</button><button type="button" data-go="toc">Contents</button>`+L.map(l=>`<button type="button" data-go="${esc(l.id)}" title="${esc(l.title||'')}">${esc(slShort(l.date||''))}</button>`).join('');
+  $('#stabs').innerHTML=`<button type="button" data-go="cover">Cover</button><button type="button" data-go="toc">Contents</button>`+L.filter(l=>!slPage(l)).map(l=>`<button type="button" data-go="${esc(l.id)}" title="${esc(l.title||'')}">${esc(slShort(l.date||''))}</button>`).join('');
   if(!$('main[data-v="letters"]').hidden){slPaginate();slShow()}else slPages=[];
   $('#slOwner').hidden=!slOwner;const f=$('#slform');if(!slOwner||f.dataset.built)return;f.dataset.built=1;
   f.innerHTML=`<div class="tend"><strong>Only you see this.</strong><span>Leave out private student information.</span>
@@ -1487,7 +1499,7 @@ function slRender(){
 function slGo(k){if(!slPages.length)slPaginate();slAt=k==='cover'?0:k==='toc'?2:(slStart[k]??0);slShow()}
 function slClear(){slEdit=null;{const t=new Date();$('#slD').value=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')}['slT','slTi','slB','slA','slM','slR','slL'].forEach(i=>$('#'+i).value='');$('#slK').selectedIndex=0;$('#slSave').textContent='Seal this letter';$('#slNew').hidden=true}
 $('#stabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)slGo(b.dataset.go)});
-$('#spread').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){slGo(g.dataset.go);return}
+$('#spread').addEventListener('click',e=>{if(e.target.closest('[data-letter]')){try{sessionStorage.setItem('slAt',slAt)}catch(x){}return}const g=e.target.closest('[data-go]');if(g){slGo(g.dataset.go);return}
   const ed=e.target.closest('.s-edit');if(!ed)return;const id=ed.dataset.l,l=slA[id];if(!l)return;
   $('#slform').hidden=false;slEdit=id;$('#slD').value=l.date||'';$('#slK').value=l.kind||SLK[0];$('#slT').value=l.tool||'';$('#slTi').value=l.title||'';$('#slB').value=l.backstory||'';$('#slA').value=l.ai||'';$('#slM').value=l.me||'';$('#slR').value=l.take||'';$('#slL').value=l.link||'';
   $('#slSave').textContent='Update this letter';$('#slNew').hidden=false;$('#slform').scrollIntoView({behavior:'smooth',block:'start'})});

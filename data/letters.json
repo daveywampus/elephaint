@@ -137,7 +137,9 @@
   ],
   "galleryNote": "Click any page to see it full size.",
   "pdf": "img/letters/final-countdown-chat.pdf",
-  "link": "https://chatgpt.com/share/6b1da1b0-ec28-83e9-be06-db7ddf043c3c"
+  "link": "https://chatgpt.com/share/6b1da1b0-ec28-83e9-be06-db7ddf043c3c",
+  "summary": "A journalism final gets rebuilt in Canvas as a retro game collection, with before-and-after pictures of the pages.",
+  "page": "letters/dec-08.html"
  },
  "L1797622000000": {
   "date": "2026-12-18",
@@ -159,7 +161,8 @@
    }
   ],
   "page": "letters/dec-18.html",
-  "note": "Update, Dec. 27: a 13th student answered the survey after this was posted. The new numbers are in the next letter. Marks: {JJ: …} is a spelling slip, in honor of Juliet Jensen. <(…)> is a grammar fix from Claude. ((…)) is an honest thought I accidentally typed. The illustrated version has the charts."
+  "note": "Update, Dec. 27: a 13th student answered the survey after this was posted. The new numbers are in the next letter. Marks: {JJ: …} is a spelling slip, in honor of Juliet Jensen. <(…)> is a grammar fix from Claude. ((…)) is an honest thought I accidentally typed. The illustrated version has the charts.",
+  "summary": "What students said about Canvas pages redesigned with AI, with six charts from the Q2 course survey."
  },
  "L1798372800000": {
   "date": "2026-12-27",
@@ -174,7 +177,8 @@
    }
   ],
   "page": "letters/dec-18-update.html",
-  "note": "Written by Claude from my Q2 course evaluation. My reflection is still to come. The illustrated version has the redrawn charts and a then-and-now table."
+  "note": "Written by Claude from my Q2 course evaluation. My reflection is still to come. The illustrated version has the redrawn charts and a then-and-now table.",
+  "summary": "One more student answered the Q2 survey, so the charts are redrawn and compared with the originals."
  },
  "L1798459200000": {
   "date": "2026-12-28",
@@ -216,6 +220,7 @@
    }
   ],
   "page": "letters/dec-28.html",
-  "note": "Marks: {JJ: …} is a spelling slip, in honor of Juliet Jensen. <(…)> is a grammar or usage fix from Claude. My words stay as I wrote them. The illustrated version has the figures, further reading and the rest of the backstory."
+  "note": "Marks: {JJ: …} is a spelling slip, in honor of Juliet Jensen. <(…)> is a grammar or usage fix from Claude. My words stay as I wrote them. The illustrated version has the figures, further reading and the rest of the backstory.",
+  "summary": "A CIP group project turns into a one-stop staff site in Canvas. Includes who caught the mistakes and how long it might take without AI."
  }
 }
